@@ -129,7 +129,7 @@ window.MOREPICK_DATA = {
       "description": "창문·문틀 틈새에 붙여 겨울 외풍을 막는 접착식 문풍지입니다. 2m 길이 6개 구성이고, 붙이기 전에 틈새 폭과 붙일 면의 재질·먼지를 확인해 주세요. 구성·배송비는 스마트스토어 상세에서 확인해 주세요.",
       "image": "./img/015.jpg",
       "url": "https://smartstore.naver.com/more-pick/products/13838918810",
-      "sourceUrl": ""
+      "sourceUrl": "https://www.threads.com/@dailytempick1/post/DgT4bDPEp-n"
     },
     {
       "id": "016",
