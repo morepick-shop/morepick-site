@@ -146,7 +146,8 @@ window.MOREPICK_DATA = {
       "category": "계절템",
       "description": "앤틱 랜턴 안에서 눈이 내리는 크리스마스 워터볼 무드등입니다. 트리·눈사람·산타·천사 4종 중에 고르고, 크기는 5×5×14cm·무게 165g이에요. LED라 선 없이 켜지고, 배터리는 AG13 3개를 따로 사서 넣어야 합니다. 구성·색상·배송비는 스마트스토어 상세에서 확인해 주세요.",
       "image": "./img/017.jpg",
-      "url": "https://smartstore.naver.com/more-pick/products/13901796619"
+      "url": "https://smartstore.naver.com/more-pick/products/13901796619",
+      "sourceUrl": "https://www.instagram.com/reel/DgUzQWTS1f-/"
     }
   ]
 };
