@@ -148,6 +148,15 @@ window.MOREPICK_DATA = {
       "image": "./img/017.jpg",
       "url": "https://smartstore.naver.com/more-pick/products/13901796619",
       "sourceUrl": "https://www.instagram.com/reel/DgUzQWTS1f-/"
+    },
+    {
+      "id": "018",
+      "name": "맥세이프 호환 카드지갑 접이식 휴대폰 거치대 2개 세트 (블랙)",
+      "category": "수납템",
+      "description": "접으면 거치대, 펴면 얇은 카드지갑이 되는 맥세이프 카드지갑 2개 세트입니다. 폰 뒤에 자석으로 붙이고, 카드는 안쪽에 넣어 다닐 수 있어요. 나무·실리콘처럼 자석이 약한 케이스에서는 붙는 힘이 떨어질 수 있습니다. 구성·색상·배송비는 스마트스토어 상세에서 확인해 주세요.",
+      "image": "./img/018.jpg",
+      "url": "https://smartstore.naver.com/more-pick/products/13838457773",
+      "sourceUrl": "https://www.instagram.com/reel/DgXF-OcS6Yw/"
     }
   ]
 };
