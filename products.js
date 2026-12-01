@@ -157,6 +157,15 @@ window.MOREPICK_DATA = {
       "image": "./img/018.jpg",
       "url": "https://smartstore.naver.com/more-pick/products/13838457773",
       "sourceUrl": "https://www.instagram.com/reel/DgXF-OcS6Yw/"
+    },
+    {
+      "id": "019",
+      "name": "차량용 전동 회전식 성에 제거기 (USB 충전식) 1개",
+      "category": "계절템",
+      "description": "회전판을 유리에 대고만 있어도 성에가 밀려나는 USB 충전식 스크레이퍼입니다. 한 손에 쥐는 형태라 장갑 낀 채로 쓰기 좋고, 두꺼운 얼음에는 한 곳에 오래 대지 말고 천천히 나눠 밀어 주세요. 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "image": "./img/019.jpg",
+      "url": "https://link.coupang.com/a/i7V3wTk3DE",
+      "sourceUrl": "https://www.instagram.com/p/DgZ8pAgy0ML/"
     }
   ]
 };
