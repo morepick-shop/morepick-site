@@ -814,6 +814,45 @@ button, input, select, textarea { font: inherit; color: inherit; }
   margin-top: clamp(26px, 3vw, 36px);
   align-items: stretch;
 }
+.plans--two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.plans--care { margin-top: clamp(16px, 2vw, 22px); }
+
+/* ---------- care (월 유지보수) group ---------- */
+.care-head {
+  margin-top: clamp(42px, 4.8vw, 64px);
+  padding-top: clamp(24px, 2.6vw, 32px);
+  border-top: 1px solid var(--line);
+}
+.care-head__kicker {
+  font-size: 0.6rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--sand);
+}
+.care-head__row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px 32px;
+  margin-top: 12px;
+}
+.care-head__title {
+  font-size: clamp(1.16rem, 1.6vw, 1.46rem);
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  color: var(--text);
+}
+.care-head__desc {
+  max-width: 46ch;
+  font-size: 0.82rem;
+  line-height: 1.75;
+  color: var(--stone);
+}
+.plan--care-strong {
+  border-color: rgba(198, 166, 121, 0.45);
+  background: rgba(198, 166, 121, 0.055);
+}
 .plan {
   position: relative;
   display: flex;

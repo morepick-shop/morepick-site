@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>스튜디오 누아 — 브랜드의 첫인상을 3일 만에 바꿉니다 | 웹 디자인 스튜디오</title>
-<meta name="description" content="스튜디오 누아는 소상공인과 작은 브랜드를 위한 웹 디자인 스튜디오입니다. 첫 3곳은 랜딩 원페이지 49만 원(이후 79만 원)·3일 완성, 브랜드 5페이지 99만 원(이후 149만 원). 30초 견적 계산기와 무료 진단 5항목, 계약 전 약속 6개를 먼저 공개합니다. 제작 과정·완성 화면 공개에 동의하면 적용되는 조건가입니다.">
+<meta name="description" content="스튜디오 누아는 소상공인과 작은 브랜드를 위한 웹 디자인 스튜디오입니다. 첫 3곳은 랜딩 원페이지 49만 원(이후 79만 원)·3일 완성, 브랜드 5페이지 99만 원(이후 149만 원). 오픈 후 월 유지보수는 라이트 99,000원·스탠다드 190,000원(12개월 약정 시 150,000원). 30초 견적 계산기와 무료 진단 5항목, 계약 전 약속 6개를 먼저 공개합니다.">
 <meta name="keywords" content="홈페이지 제작, 랜딩페이지, 웹사이트 제작, 소상공인 홈페이지, 브랜드 홈페이지, 홈페이지 견적 계산기, 무료 홈페이지 진단, 스튜디오 누아, Studio NUA">
 <meta name="author" content="스튜디오 누아">
 <meta name="theme-color" content="#0b0a09">
@@ -27,7 +27,7 @@
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="preload" href="assets/fonts/PretendardSubset.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/fonts/fonts.css?v=20261129">
-<link rel="stylesheet" href="styles.css?v=20261130">
+<link rel="stylesheet" href="styles.css?v=20261201">
 <script>document.documentElement.classList.add('js');</script>
 
 <script type="application/ld+json">
@@ -53,7 +53,8 @@
     { "@type": "Offer", "name": "랜딩 원페이지 첫 3곳 조건가 (포트폴리오 공개 동의)", "price": "490000", "priceCurrency": "KRW" },
     { "@type": "Offer", "name": "브랜드 5페이지", "price": "1490000", "priceCurrency": "KRW" },
     { "@type": "Offer", "name": "브랜드 5페이지 첫 3곳 조건가 (포트폴리오 공개 동의)", "price": "990000", "priceCurrency": "KRW" },
-    { "@type": "Offer", "name": "월 유지보수", "price": "49000", "priceCurrency": "KRW" }
+    { "@type": "Offer", "name": "월 유지보수 라이트", "price": "99000", "priceCurrency": "KRW", "description": "문구·사진·가격 수정 월 2건, 링크·폼 점검, 백업·보안" },
+    { "@type": "Offer", "name": "월 유지보수 스탠다드", "price": "190000", "priceCurrency": "KRW", "description": "수정 월 4건, 장애 대응 48시간, 월 1회 유입·문의 리포트. 12개월 약정 시 월 150,000원" }
   ]
 }
 </script>
@@ -79,14 +80,14 @@
       <a class="nav__link" href="#estimate">견적</a>
       <a class="nav__link" href="#process">과정</a>
       <a class="nav__link" href="#faq">질문</a>
-      <a class="nav__link nav__link--cta" href="#contact">무료 시안 · 견적</a>
+      <a class="nav__link nav__link--cta" href="#contact">1섹션 무료 시안</a>
       <div class="nav__foot">
         <p>평일 10:00 – 19:00</p>
         <a href="tel:+821022947561">010-2294-7561</a>
       </div>
     </nav>
 
-    <a class="header-cta" href="#contact">무료 시안 받기</a>
+    <a class="header-cta" href="#contact">1섹션 무료 시안</a>
 
     <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="메뉴 열기">
       <span></span><span></span>
@@ -117,7 +118,7 @@
         </p>
 
         <div class="hero__actions">
-          <a class="btn btn--light" href="#contact">무료 시안 · 견적 문의 <span aria-hidden="true">→</span></a>
+          <a class="btn btn--light" href="#contact">첫 화면 1섹션 무료 시안 <span aria-hidden="true">→</span></a>
           <a class="btn btn--ghost" href="#work">작업 보기</a>
         </div>
 
@@ -171,7 +172,7 @@
       </div>
       <div class="trust__item">
         <span class="trust__ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 10.5h18M8 14h3M8 17h6"/></svg></span>
-        <p><strong>월 4팀 한정</strong><span>한 사람이 끝까지 제작</span></p>
+        <p><strong>동시 진행 4팀</strong><span>한 사람이 끝까지 제작</span></p>
       </div>
     </div>
   </div>
@@ -416,8 +417,8 @@
       <p class="capacity reveal">
         <span class="capacity__dot" aria-hidden="true"></span>
         <span class="capacity__label">MONTHLY CAP</span>
-        <span class="capacity__value">월 4팀 한정</span>
-        <span class="capacity__desc">한 사람이 기획부터 배포까지 — 동시에 4팀까지만 받습니다</span>
+        <span class="capacity__value">동시 진행 4팀 한정</span>
+        <span class="capacity__desc">한 사람이 기획부터 배포까지 — 동시에 4팀, 다음 순서로 예약</span>
       </p>
 
       <div class="offer reveal">
@@ -430,7 +431,7 @@
         </p>
       </div>
 
-      <div class="plans">
+      <div class="plans plans--two">
         <article class="plan reveal" data-plan="landing" data-name="랜딩 원페이지" data-price="790000" data-offer="490000" data-term="영업일 3일" data-rev="2회">
           <p class="plan__kicker">LANDING</p>
           <h3 class="plan__name">랜딩 원페이지</h3>
@@ -470,21 +471,48 @@
           <a class="btn btn--light plan__cta" href="#contact">이 패키지로 문의</a>
         </article>
 
-        <article class="plan reveal">
-          <p class="plan__kicker">CARE</p>
-          <h3 class="plan__name">월 유지보수</h3>
-          <p class="plan__price"><strong>49,000</strong>원<span> / 월</span></p>
-          <p class="plan__term">오픈 후 선택 · 언제든 해지</p>
-          <p class="plan__desc">직접 손대기 어려운 부분만 맡기세요. 문구·사진·가격 수정과 점검을 매달 처리합니다.</p>
+      </div>
+
+      <div class="care-head reveal">
+        <p class="care-head__kicker">AFTER OPEN · CARE</p>
+        <div class="care-head__row">
+          <h3 class="care-head__title">오픈한 뒤의 일은, 매달 맡기실 수 있습니다.</h3>
+          <p class="care-head__desc">문구·사진·가격이 바뀔 때마다 연락하지 않아도 됩니다. 만든 사람이 그대로 맡습니다.</p>
+        </div>
+      </div>
+
+      <div class="plans plans--two plans--care">
+        <article class="plan plan--care reveal">
+          <p class="plan__kicker">CARE · LIGHT</p>
+          <h3 class="plan__name">유지보수 라이트</h3>
+          <p class="plan__price"><strong>99,000</strong>원<span> / 월</span></p>
+          <p class="plan__term">월 단위 결제 · 약정 없음</p>
+          <p class="plan__desc">바뀌는 곳만 매달 처리합니다. 문구·사진·가격 수정과 점검, 백업·보안까지.</p>
           <ul class="plan__list">
-            <li>문구 · 사진 · 가격 수정 월 2건</li>
+            <li>문구 · 사진 · 가격 수정 <b>월 2건</b></li>
             <li>링크 · 폼 · 이미지 점검</li>
             <li>백업 · 보안 · 속도 점검</li>
             <li>도메인 · 호스팅 만료 알림</li>
-            <li>긴급 수정 우선 대응</li>
-            <li>월 1회 방문자 · 문의 요약</li>
+            <li>영업일 24시간 안에 처리</li>
           </ul>
-          <a class="btn btn--ghost plan__cta" href="#contact">유지보수 문의</a>
+          <a class="btn btn--ghost plan__cta" href="#contact">라이트로 문의</a>
+        </article>
+
+        <article class="plan plan--care plan--care-strong reveal">
+          <p class="plan__kicker">CARE · STANDARD</p>
+          <h3 class="plan__name">유지보수 스탠다드</h3>
+          <p class="plan__price"><strong>190,000</strong>원<span> / 월</span></p>
+          <p class="plan__term">12개월 약정 시 월 150,000원</p>
+          <p class="plan__desc">수정이 잦거나 매달 문의 흐름을 보고 싶은 분께. 장애 대응과 유입 리포트까지 함께 갑니다.</p>
+          <ul class="plan__list">
+            <li>문구 · 사진 · 가격 수정 <b>월 4건</b></li>
+            <li>링크 · 폼 · 이미지 점검</li>
+            <li>백업 · 보안 · 속도 점검</li>
+            <li>장애 대응 <b>48시간 이내</b></li>
+            <li>월 1회 유입 · 문의 리포트</li>
+            <li>도메인 · 호스팅 만료 알림</li>
+          </ul>
+          <a class="btn btn--light plan__cta" href="#contact">스탠다드로 문의</a>
         </article>
       </div>
 
@@ -493,6 +521,7 @@
         <dl class="terms__grid">
           <div><dt>추가 페이지</dt><dd>1페이지 150,000원</dd></div>
           <div><dt>결제</dt><dd>착수금 50% · 오픈 후 50%</dd></div>
+          <div><dt>유지보수</dt><dd>라이트 월 99,000원 · 스탠다드 월 190,000원 (12개월 약정 시 150,000원)</dd></div>
           <div><dt>도메인 · 호스팅</dt><dd>고객 명의로 구매, 실비 연 2만 원대</dd></div>
           <div><dt>사진 촬영</dt><dd>별도 (무료 이미지·합성으로 대체 가능)</dd></div>
           <div><dt>로고 · 브랜딩</dt><dd>별도 견적</dd></div>
@@ -683,11 +712,11 @@
                 </span>
               </label>
               <label class="calc-opt calc-opt--check">
-                <input type="checkbox" name="calc-opt" value="care" data-label="월 유지보수" data-add="0" data-monthly="49000">
+                <input type="checkbox" name="calc-opt" value="care" data-label="월 유지보수(스탠다드)" data-add="0" data-monthly="190000">
                 <span class="calc-opt__box">
-                  <span class="calc-opt__title">월 유지보수</span>
-                  <span class="calc-opt__meta">문구·사진·가격 수정 월 2건, 언제든 해지</span>
-                  <span class="calc-opt__price">49,000원 / 월</span>
+                  <span class="calc-opt__title">월 유지보수 · 스탠다드</span>
+                  <span class="calc-opt__meta">수정 월 4건 · 장애 대응 48시간 · 12개월 약정 시 월 150,000원</span>
+                  <span class="calc-opt__price">190,000원 / 월</span>
                 </span>
               </label>
               <label class="calc-opt calc-opt--check">
@@ -699,7 +728,7 @@
                 </span>
               </label>
             </div>
-            <p class="calc__note">도메인은 실비(연 2만 원대)로 정산합니다. 로고·브랜딩과 사진 촬영은 별도 견적입니다.</p>
+            <p class="calc__note">도메인은 실비(연 2만 원대)로 정산합니다. 유지보수는 라이트 월 99,000원 · 스탠다드 월 190,000원 두 가지입니다. 로고·브랜딩과 사진 촬영은 별도 견적입니다.</p>
           </div>
 
           <div class="calc__foot">
@@ -844,6 +873,11 @@
         </details>
 
         <details class="faq__item">
+          <summary><span>유지보수 라이트와 스탠다드는 어떻게 다른가요?</span><i aria-hidden="true"></i></summary>
+          <div class="faq__body">
+            <p>라이트(월 99,000원)는 문구·사진·가격 수정 월 2건과 링크·폼 점검, 백업·보안 점검을 처리합니다. 스탠다드(월 190,000원, 12개월 약정 시 월 150,000원)는 수정 4건에 장애 대응 48시간 이내, 매달 유입·문의 리포트까지 포함합니다. 둘 다 오픈 후에 시작하고 결제는 매달 합니다. 약정 없이 시작했는데 나중에 12개월 약정으로 바꾸셔도 됩니다.</p>
+
+        <details class="faq__item">
           <summary><span>계산기에 나온 금액 그대로 진행되나요?</span><i aria-hidden="true"></i></summary>
           <div class="faq__body">
             <p>계산기는 사이트에 공개한 가격표와 같은 규칙으로 계산합니다. 화면에 나온 범위 안에서 상담을 시작하고, 계산기에 없는 옵션(로고·촬영·예약 기능)은 범위를 확인한 뒤 따로 견적합니다. 어떤 경우에도 견적서에 적힌 금액 밖으로 청구하지 않습니다.</p>
@@ -858,9 +892,9 @@
         </details>
 
         <details class="faq__item">
-          <summary><span>월 4팀 한정이 무슨 뜻인가요?</span><i aria-hidden="true"></i></summary>
+          <summary><span>동시 진행 4팀이 무슨 뜻인가요?</span><i aria-hidden="true"></i></summary>
           <div class="faq__body">
-            <p>한 사람이 기획부터 배포까지 끝까지 하기 때문에, 한 달에 네 팀까지만 받습니다. 동시에 여러 건을 맡으면 3일 약속을 지킬 수 없어서 정한 기준입니다. 그 달 자리가 차면 다음 달 일정으로 안내드리고, 급하시면 먼저 말씀해 주세요.</p>
+            <p>한 사람이 기획부터 배포까지 끝까지 하기 때문에, 동시에 진행하는 제작은 네 팀까지입니다. 여러 건을 한꺼번에 맡으면 3일 약속을 지킬 수 없어서 정한 기준입니다. 자리가 차면 다음 순서로 예약받고, 시작 가능한 날짜는 상담 때 바로 알려드립니다. 월 유지보수는 제작 일정과 별개로 받습니다.</p>
           </div>
         </details>
 
@@ -909,7 +943,7 @@
           <li><span>응답</span>영업일 기준 24시간 이내</li>
           <li><span>시간</span>평일 10:00 – 19:00</li>
           <li><span>지역</span>서울 · 전국 원격 진행</li>
-          <li><span>제작</span>월 4팀 한정 · 시작 가능한 날짜는 상담 때 안내</li>
+          <li><span>제작</span>동시 진행 4팀 · 다음 시작일은 상담 때 안내</li>
         </ul>
       </div>
 
@@ -1001,7 +1035,7 @@
     <div class="footer__contact">
       <a href="tel:+821022947561">010-2294-7561</a>
       <p>평일 10:00 – 19:00</p>
-      <a class="footer__cta" href="#contact">무료 시안 받기 <span aria-hidden="true">→</span></a>
+      <a class="footer__cta" href="#contact">1섹션 무료 시안 <span aria-hidden="true">→</span></a>
     </div>
   </div>
 
