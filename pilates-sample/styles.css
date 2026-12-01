@@ -122,13 +122,34 @@ body::after{
 .demo-bar__cta strong{font-weight:500;letter-spacing:.02em}
 .demo-bar__cta:hover{color:#b7c4ad;border-bottom-color:#b7c4ad}
 
+/* 누아 견적 문의 링크 */
+.demo-bar__nua{
+  flex:0 0 auto;
+  display:inline-flex;
+  align-items:center;
+  gap:5px;
+  color:#b7c4ad;
+  border:1px solid rgba(183,196,173,.5);
+  padding:4px 9px 3px;
+  line-height:1;
+  white-space:nowrap;
+  letter-spacing:.02em;
+  transition:background-color .2s ease,color .2s ease,border-color .2s ease;
+}
+.demo-bar__nua:hover,.demo-bar__nua:focus-visible{background:#b7c4ad;color:#24261f;border-color:#b7c4ad}
+.demo-bar__nua-short{display:none}
+
 @media (max-width:720px){
   .demo-bar{gap:9px;font-size:11px;min-height:46px}
   .demo-bar__text{display:none}
   .demo-bar__text--short{display:inline;flex:1 1 auto;min-width:0;font-size:10px;letter-spacing:0;opacity:.72}
   .demo-bar__cta{flex:0 0 auto;text-align:right;border-bottom:0}
   .demo-bar__cta-label{display:none}
+  .demo-bar__nua{padding:4px 8px 3px}
+  .demo-bar__nua-long{display:none}
+  .demo-bar__nua-short{display:inline}
 }
+@media (max-width:340px){.demo-bar__text--short{display:none}}
 @media print{.demo-bar{display:none}}
 
 /* =========================================================
