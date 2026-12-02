@@ -174,7 +174,7 @@ window.MOREPICK_DATA = {
       "description": "찻잔·머그를 올려 두는 대나무 티코스터 12개 세트입니다. 지름 약 8.5cm(안쪽 6cm)라 작은 찻잔부터 머그까지 올라가고, 다과 자리에 열두 개를 한 번에 깔 수 있어요. 대나무라 물에 젖은 채로 오래 두면 상할 수 있으니 쓴 뒤에는 말려서 보관해 주세요. 구성·배송비는 스마트스토어 상세에서 확인해 주세요.",
       "image": "./img/020.jpg",
       "url": "https://smartstore.naver.com/more-pick/products/13914479719",
-      "sourceUrl": "https://www.threads.com/@dailytempick1/"
+      "sourceUrl": "https://www.threads.com/@dailytempick1/post/DgbmrEvkh4u"
     }
   ]
 };
