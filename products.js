@@ -184,6 +184,15 @@ window.MOREPICK_DATA = {
       "image": "./img/021.jpg",
       "url": "https://smartstore.naver.com/more-pick/products/13914479415",
       "sourceUrl": "https://www.threads.com/@dailytempick1/post/DgeLfK0EjWm"
+    },
+    {
+      "id": "022",
+      "name": "크리스마스 트리 블록 오르골 조립 키트",
+      "category": "시즌템",
+      "description": "블록을 한 칸씩 끼워 만드는 미니 크리스마스 트리입니다. 완성한 트리를 오르골 베이스에 올리면 음악에 맞춰 천천히 돌아가고, 금색 벨·리본·선물 피규어로 장식까지 마무리할 수 있어요. 조립 순서가 그림 설명서로 들어 있고, 부품이 작아 어린아이와 함께할 때는 손이 닿지 않는 곳에 두는 게 좋아요. 구성·배송은 판매처 상세에서 확인해 주세요.",
+      "image": "./img/022.jpg",
+      "url": "https://link.coupang.com/a/ja6JmhWrgy",
+      "sourceUrl": ""
     }
   ]
 };
