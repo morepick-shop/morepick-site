@@ -183,7 +183,7 @@ window.MOREPICK_DATA = {
       "description": "책 양옆에 세워 책이 밀리지 않게 잡아 주는 컬러 북엔드입니다. 2개 1세트 × 5세트, 총 10개 구성이라 책장 칸마다 나눠 쓸 수 있어요. 색상은 블랙·그린·블루·핑크 중 랜덤으로 오고, 두꺼운 책을 많이 세울 때는 한 세트를 책에 가까이 붙여 주세요. 구성·배송비는 스마트스토어 상세에서 확인해 주세요.",
       "image": "./img/021.jpg",
       "url": "https://smartstore.naver.com/more-pick/products/13914479415",
-      "sourceUrl": "https://www.threads.com/@dailytempick1/"
+      "sourceUrl": "https://www.threads.com/@dailytempick1/post/DgeLfK0EjWm"
     }
   ]
 };
