@@ -7,12 +7,12 @@
  *
  * 2) Abacus — 무료 카운터 API (계정 불필요). XKey 대시보드가 안 열릴 때 숫자를
  *    직접 확인하는 백업용. 키 규칙:
- *      pv              전체 페이지뷰
- *      pv-YYYY-MM-DD   날짜별 페이지뷰
- *      ref-<경로>       유입 경로별 (youtube / instagram / threads / direct ...)
- *      c<상품번호>      상품 클릭 (카드·모달 버튼)
- *      o<상품번호>      ?p=<상품번호> 로 상품이 열린 횟수
- *      cstore          스마트스토어 배너 클릭
+ *      views             전체 페이지뷰
+ *      views-YYYY-MM-DD  날짜별 페이지뷰
+ *      src-<경로>        유입 경로별 (youtube / instagram / threads / direct ...)
+ *      click-<상품번호>   상품 클릭 (카드·모달 버튼)
+ *      open-<상품번호>    ?p=<상품번호> 로 상품이 열린 횟수
+ *      store-click       스마트스토어 배너 클릭
  *    읽기: https://abacus.jasoncameron.dev/get/morepick-shop.github.io/<키>
  */
 (function () {
@@ -81,17 +81,17 @@
   });
 
   /* ── 페이지뷰 ── */
-  hit("pv");
-  hit("pv-" + ymd(new Date()));
-  hit("ref-" + source());
+  hit("views");
+  hit("views-" + ymd(new Date()));
+  hit("src-" + source());
 
   /* ── 상품 클릭 (카드·모달 구매 버튼: data-mp="022") ── */
   document.addEventListener("click", function (ev) {
     var t = ev.target && ev.target.closest ? ev.target.closest("[data-mp], #storeBanner") : null;
     if (!t) return;
-    if (t.id === "storeBanner") { hit("cstore"); return; }
+    if (t.id === "storeBanner") { hit("store-click"); return; }
     var id = t.getAttribute("data-mp");
-    if (id) hit("c" + id);
+    if (id) hit("click-" + id);
   }, true);
 
   /* ── ?p=022 로 상품 시트가 열린 경우 (한 번만) ── */
@@ -102,7 +102,7 @@
       id = String(id || "");
       if (!/^[0-9]{3}$/.test(id) || opened[id]) return;
       opened[id] = 1;
-      hit("o" + id);
+      hit("open-" + id);
       goal(id + " 열림");
     }
   };
