@@ -3,6 +3,9 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#fceff1">
+<!-- 무료 유입·클릭 측정: XKey(대시보드) + track.js(보조/백업 카운터). 화면·링크에는 영향 없음 -->
+<script src="./track.js?v=20261204-1"></script>
+<script defer data-site="ilHzPN4E7z" src="https://xkey.co.uk/a.js"></script>
 <meta name="description" content="데일리템픽 - 살림·생활 꿀템 모음. 상품번호나 키워드로 찾아보세요.">
 <title>데일리템픽 | 살림·생활 꿀템 모음</title>
 <style>
@@ -321,7 +324,7 @@ body.spot-open{overflow:hidden}
   <p class="guide">👆🏻 상품번호나 키워드로 검색해주세요 🩷</p>
   <hr class="divider">
 
-  <a class="banner" id="storeBanner" href="#" target="_blank" rel="noopener noreferrer" hidden>
+  <a class="banner" id="storeBanner" href="#" target="_blank" rel="noopener noreferrer" data-xkey-goal="스토어 배너" hidden>
     <span class="banner__thumb"><img src="./avatar.png" alt="" width="58" height="58"></span>
     <span class="banner__text">🏡 모어픽 스마트스토어 바로가기</span>
     <span class="chev">
@@ -435,6 +438,8 @@ function render(){
   found.forEach(p => {
     const a = node("a","item");
     a.dataset.id = p.id;
+    a.dataset.mp = p.id;
+    a.setAttribute("data-xkey-goal", p.id + " 클릭");
     a.href = safeUrl(p.url) || "#";
     a.target = "_blank";
     a.rel = /coupang\.com/i.test(p.url) ? "noopener noreferrer sponsored" : "noopener noreferrer";
@@ -551,6 +556,8 @@ function openSpot(p){
   }
 
   spotCta.href = safeUrl(p.url) || "#";
+  spotCta.dataset.mp = p.id;
+  spotCta.setAttribute("data-xkey-goal", p.id + " 클릭");
   spotCta.rel = isCoupang ? "noopener noreferrer sponsored" : "noopener noreferrer";
   spotCtaSub.textContent = isCoupang ? "쿠팡에서 확인" : (isStore ? "스마트스토어에서 확인" : "판매처에서 확인");
   spotNote.hidden = !isCoupang;
@@ -560,6 +567,7 @@ function openSpot(p){
   spot.hidden = false;
   spot.setAttribute("aria-hidden", "false");
   document.body.classList.add("spot-open");
+  if(window.morepickTrack) window.morepickTrack.opened(p.id);
   try{ history.replaceState(history.state, "", location.pathname + "?p=" + encodeURIComponent(p.id)); }catch(e){}
   requestAnimationFrame(() => {
     try{ spot.querySelector(".spot__sheet").focus({preventScroll:true}); }catch(e){}
