@@ -201,7 +201,7 @@ window.MOREPICK_DATA = {
       "description": "세면대 위에 모아 두는 욕실 4종 세트입니다. 디스펜서·칫솔꽂이·다용도컵·비누받침이 물받침대 하나에 올라가고, 색상은 화이트예요. 레진 소재라 미세한 스크래치·광택 차이가 있을 수 있는 B급 실속 상품입니다. 구성·배송은 스마트스토어 상세에서 확인해 주세요.",
       "image": "./img/023.jpg",
       "url": "https://smartstore.naver.com/more-pick/products/13922852759",
-      "sourceUrl": ""
+      "sourceUrl": "https://www.threads.com/@dailytempick1/post/DggwihLEmCK"
     }
   ]
 };
