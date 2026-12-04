@@ -202,6 +202,15 @@ window.MOREPICK_DATA = {
       "image": "./img/023.jpg",
       "url": "https://smartstore.naver.com/more-pick/products/13922852759",
       "sourceUrl": "https://www.threads.com/@dailytempick1/post/DggwihLEmCK"
+    },
+    {
+      "id": "024",
+      "name": "크리스마스 트리 프로젝터 조명 USB 트리 무드등 6가지 패턴",
+      "category": "시즌템",
+      "description": "USB에 꽂아 벽이나 천장에 크리스마스 장면을 비추는 미니 트리 프로젝터입니다. 각도를 돌려 원하는 곳에 맞추고, 렌즈를 바꿔 트리·눈송이·산타 등 6가지 장면을 고를 수 있어요. 불을 끈 어두운 방에서 켜야 색이 또렷하게 보이고, USB 어댑터·보조배터리에 연결해 씁니다. 구성·배송은 판매처 상세에서 확인해 주세요.",
+      "image": "./img/024.jpg",
+      "url": "https://link.coupang.com/a/jcKKvysLvg",
+      "sourceUrl": ""
     }
   ]
 };
