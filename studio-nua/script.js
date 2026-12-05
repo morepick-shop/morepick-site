@@ -460,6 +460,135 @@
     setCalcStep(1);
   }
 
+  /* ---------- hero reel: two films, one screen ---------- */
+  (function heroReel() {
+    var hero = doc.getElementById('top');
+    var stage = hero ? hero.querySelector('.hero__stage') : null;
+    if (!hero || !stage) return;
+
+    var films = [].slice.call(hero.querySelectorAll('.hero__video'));
+    var ambs = [].slice.call(hero.querySelectorAll('.hero__amb'));
+    var tabs = [].slice.call(hero.querySelectorAll('.hero__tab'));
+    var soundBtn = hero.querySelector('.hero__sound');
+    var bars = tabs.map(function (t) { return t.querySelector('.hero__tab-bar > span'); });
+    if (films.length < 2) return;
+
+    var current = 0;
+    var soundOn = false;
+    var userPicked = false;
+    var inView = true;
+    /* the blurred ambient only exists on wide screens; phones never fetch it */
+    var wide = window.matchMedia('(min-width: 981px)').matches;
+    if (!wide) {
+      ambs.forEach(function (v) { v.preload = 'none'; v.pause(); });
+    }
+
+    function play(v) {
+      var p = v.play();
+      if (p && p.catch) p.catch(function () {});
+    }
+
+    function paint() {
+      films.forEach(function (v, i) {
+        var on = i === current;
+        v.classList.toggle('is-active', on);
+        v.muted = !(on && soundOn);
+        if (!on) { v.pause(); }
+        else if (inView) { play(v); }
+      });
+      ambs.forEach(function (v, i) {
+        if (!wide) return;
+        var on = i === current;
+        v.classList.toggle('is-on', on);
+        if (on) { play(v); } else { v.pause(); }
+      });
+      tabs.forEach(function (t, i) {
+        var on = i === current;
+        t.classList.toggle('is-active', on);
+        t.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+      bars.forEach(function (b, i) { if (b) b.style.width = i === current ? b.style.width : '0%'; });
+      if (soundBtn) {
+        soundBtn.setAttribute('aria-pressed', soundOn ? 'true' : 'false');
+        var label = soundBtn.querySelector('span');
+        if (label) label.textContent = soundOn ? '소리 끄기' : '소리 켜기';
+      }
+    }
+
+    function activate(i, byUser) {
+      current = (i + films.length) % films.length;
+      if (byUser) userPicked = true;
+      films[current].currentTime = 0;
+      if (films[current].preload !== 'auto') { films[current].preload = 'auto'; films[current].load(); }
+      paint();
+    }
+
+    tabs.forEach(function (t, i) {
+      t.addEventListener('click', function () { activate(i, true); });
+    });
+
+    films.forEach(function (v, i) {
+      v.addEventListener('click', function () {
+        if (v.paused) { play(v); } else { v.pause(); }
+      });
+      v.addEventListener('timeupdate', function () {
+        var bar = bars[i];
+        if (!bar || i !== current) return;
+        var d = v.duration || 12;
+        bar.style.width = Math.min(100, (v.currentTime / d) * 100).toFixed(1) + '%';
+      });
+      /* auto-advance the showreel until the visitor picks one */
+      v.addEventListener('ended', function () {
+        if (userPicked) { activate(i, false); return; }
+        activate((i + 1) % films.length, false);
+      });
+    });
+
+    if (soundBtn) {
+      soundBtn.addEventListener('click', function () {
+        soundOn = !soundOn;
+        films.forEach(function (v) { v.muted = true; });
+        paint();
+      });
+    }
+
+    if ('IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          inView = e.isIntersecting;
+          films.forEach(function (v) { if (inView && v.classList.contains('is-active')) play(v); else v.pause(); });
+          if (wide) { ambs.forEach(function (v) { if (inView && v.classList.contains('is-on')) play(v); else v.pause(); }); }
+        });
+      }, { threshold: 0.15 });
+      io.observe(hero);
+    }
+
+    if (reduceMotion) {
+      films.forEach(function (v) { v.pause(); v.currentTime = 0; });
+      ambs.forEach(function (v) { v.pause(); });
+    } else {
+      paint();
+      /* prepare the second film (and the ambient on desktop) in the background */
+      window.setTimeout(function () {
+        var mode = wide ? 'auto' : 'metadata';
+        var targets = [films[1]].concat(wide ? ambs : []);
+        targets.forEach(function (v) {
+          if (!v) return;
+          if (v.preload !== mode) { v.preload = mode; v.load(); }
+          if (v.classList.contains('is-on') && inView) play(v);
+        });
+      }, 2400);
+    }
+
+    /* keep the switcher honest if the browser pauses the film on its own */
+    doc.addEventListener('visibilitychange', function () {
+      if (!doc.hidden && inView && !reduceMotion) {
+        var v = films[current];
+        if (v && v.paused) play(v);
+      }
+    });
+  })();
+
   /* ---------- film samples: sound toggle + play while in view ---------- */
   var filmVideos = doc.querySelectorAll('.film__video');
   if (filmVideos.length) {
