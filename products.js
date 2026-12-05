@@ -211,6 +211,15 @@ window.MOREPICK_DATA = {
       "image": "./img/024.jpg",
       "url": "https://link.coupang.com/a/jcKKvysLvg",
       "sourceUrl": ""
+    }    ,
+    {
+      "id": "025",
+      "name": "현관문 창문 방풍비닐 겨울 외풍차단 틈새 바람막이",
+      "category": "겨울템",
+      "description": "창틀·문틀에 찍찍이로 붙여 창 전체를 투명 비닐로 덮는 겨울 방풍 시트입니다. 뽁뽁이처럼 유리를 가리지 않아 바깥이 그대로 보이고, 한쪽을 떼었다 다시 붙여 환기할 수 있어요. 붙이기 전에 틀의 먼지를 닦고, 비닐이 팽팽하게 당겨지도록 위에서 아래로 붙이면 주름이 적습니다. 구성·치수·배송은 스마트스토어 상세에서 확인해 주세요.",
+      "image": "./img/025.jpg",
+      "url": "https://smartstore.naver.com/more-pick/products/13873453007",
+      "sourceUrl": ""
     }
   ]
 };
