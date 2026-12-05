@@ -220,6 +220,15 @@ window.MOREPICK_DATA = {
       "image": "./img/025.jpg",
       "url": "https://smartstore.naver.com/more-pick/products/13873453007",
       "sourceUrl": ""
+    },
+    {
+      "id": "026",
+      "name": "네오투엠 USB 컵워머 55도 보온 컵받침대 머그워머 (그린·화이트·핑크)",
+      "category": "겨울템",
+      "description": "USB에 꽂아 쓰는 55도 보온 컵받침대입니다. 컵을 올리면 자동으로 켜지고 빼면 꺼지며, 책상·주방 어디서든 캔커피·머그·분유병을 따뜻하게 유지해요. 컵은 포함되지 않고, 5V USB 어댑터에 연결해 평평한 바닥에 두고 씁니다. 색상은 그린·화이트·핑크 세 가지이고 구성·배송은 판매처 상세에서 확인해 주세요.",
+      "image": "./img/026.jpg",
+      "url": "https://www.coupang.com/vp/products/6207914855?vendorItemId=96449298510",
+      "sourceUrl": ""
     }
   ]
 };
