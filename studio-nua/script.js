@@ -460,6 +460,51 @@
     setCalcStep(1);
   }
 
+  /* ---------- film samples: sound toggle + play while in view ---------- */
+  var filmVideos = doc.querySelectorAll('.film__video');
+  if (filmVideos.length) {
+    function playQuiet(v) {
+      var p = v.play();
+      if (p && p.catch) p.catch(function () { /* autoplay blocked */ });
+    }
+
+    function setSound(video, on) {
+      video.muted = !on;
+      var btn = video.parentElement.querySelector('.film__sound');
+      if (!btn) return;
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      var label = btn.querySelector('span');
+      if (label) label.textContent = on ? '소리 끄기' : '소리 켜기';
+    }
+
+    filmVideos.forEach(function (video) {
+      var btn = video.parentElement.querySelector('.film__sound');
+      if (btn) {
+        btn.addEventListener('click', function () {
+          var turnOn = video.muted;
+          filmVideos.forEach(function (other) { setSound(other, other === video ? turnOn : false); });
+          if (turnOn) playQuiet(video);
+        });
+      }
+      video.addEventListener('click', function () {
+        if (video.paused) playQuiet(video);
+        else video.pause();
+      });
+      if (reduceMotion) video.pause();
+    });
+
+    if ('IntersectionObserver' in window && !reduceMotion) {
+      var filmIo = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          var v = entry.target;
+          if (entry.isIntersecting) playQuiet(v);
+          else v.pause();
+        });
+      }, { threshold: 0.2 });
+      filmVideos.forEach(function (v) { filmIo.observe(v); });
+    }
+  }
+
   /* ---------- year ---------- */
   var year = doc.getElementById('year');
   if (year) year.textContent = String(new Date().getFullYear());
