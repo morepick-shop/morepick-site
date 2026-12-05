@@ -5,6 +5,7 @@
 <meta name="theme-color" content="#0c1422">
 <!-- 무료 유입·클릭 측정(Abacus·계정 불필요). 화면·링크에는 영향 없음 -->
 <script src="./track.js?v=20261205-1"></script>
+<meta name="robots" content="noindex, nofollow">
 <meta name="description" content="픽템노트 - 직접 써보고 골라온 가성비 생활꿀템·신박템 모음. 상품번호나 키워드로 찾아보세요.">
 <meta property="og:title" content="픽템노트 | 오늘의 꿀템 모음">
 <meta property="og:description" content="직접 써보고 골라온 가성비 생활꿀템·신박템을 30초 안에 보여드려요.">
@@ -247,16 +248,16 @@ body.spot-open{overflow:hidden}
 .spot__close:active{transform:scale(.94)}
 .spot__body{flex:1 1 auto;min-height:0;overflow-y:auto;-webkit-overflow-scrolling:touch;padding:12px 18px 6px;text-align:center}
 .spot__media{
-  position:relative;margin:0 auto;width:100%;height:clamp(180px,31vh,266px);
+  position:relative;margin:0 auto;width:min(100%,320px);aspect-ratio:1/1;max-height:38vh;
   border-radius:16px;background:#0f1a2a;border:1px solid var(--line);
   overflow:hidden;display:grid;place-items:center;font-size:44px;
 }
 .spot__media img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;display:block}
 .spot__name{
-  margin:14px 0 0;font-size:18px;font-weight:800;line-height:1.42;
-  letter-spacing:-.6px;color:#fff;word-break:keep-all;
+  margin:16px 0 0;font-size:17.5px;font-weight:800;line-height:1.5;
+  letter-spacing:-.6px;color:#fff;word-break:keep-all;padding-bottom:2px;
 }
-.spot__meta{margin:7px 0 0;font-size:12.5px;color:var(--muted);letter-spacing:-.2px}
+.spot__meta{margin:9px 0 0;font-size:12.5px;color:var(--muted);letter-spacing:-.2px}
 .spot__desc{
   margin:12px 0 0;font-size:13px;line-height:1.75;color:var(--ink2);
   letter-spacing:-.2px;word-break:keep-all;text-align:left;
@@ -290,7 +291,7 @@ body.spot-open{overflow:hidden}
 @media (min-width:640px){
   .spot{align-items:center;padding:32px 20px}
   .spot__sheet{border-radius:22px;max-height:min(88vh,760px)}
-  .spot__media{height:clamp(200px,30vh,280px)}
+  .spot__media{width:min(100%,340px);max-height:34vh}
 }
 </style>
 </head>
