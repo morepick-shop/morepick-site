@@ -238,6 +238,14 @@ window.MOREPICK_DATA = {
       "image": "./img/027.jpg",
       "url": "https://link.coupang.com/a/jf0ZgLnYnQ",
       "sourceUrl": ""
+    },
+    {
+      "id": "028",
+      "name": "글라스터 접이식 건조대 + 보조패드 중 2p (혼합색상)",
+      "category": "생활템",
+      "description": "벽에 붙여두고 필요할 때만 펼쳐 쓰는 접이식 미니 건조대. 수건·양말·옷걸이를 네 칸에 나눠 걸고 다 쓰면 벽에 납작하게 접힙니다. 못 없이 유리·타일에 붙는 부착 패드 방식이며, 무거운 이불보다는 수건·속옷 위주로 거는 것이 좋습니다.",
+      "image": "./img/028.jpg",
+      "url": "https://link.coupang.com/a/jf039n3qcm"
     }
   ]
 };
