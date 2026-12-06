@@ -83,7 +83,7 @@ window.MOREPICK_DATA = {
       "category": "주방템",
       "description": "프라이팬과 냄비를 세워서 한 칸에 하나씩 보관하는 5단 정리대입니다. 크기는 25×25×48cm, 스테인리스 재질이고 물이 묻어도 잘 부식되지 않습니다. 설치 전에 하부장 문 높이(48cm)를 한 번 재보시고, 뚜껑은 따로 세워 보관해야 합니다. 구매 전 판매자명 모어픽과 선택 옵션을 확인해 주세요.",
       "image": "https://cdn1.domeggook.com/upload/item/2026/10/17/17922321819C26AD8B3A5F1EC2B95A2A/17922321819C26AD8B3A5F1EC2B95A2A_img_760?hash=0f176600752ffc2a17d719fd5526d976",
-      "url": "https://smartstore.naver.com/more-pick/products/13873527432",
+      "url": "https://link.coupang.com/a/jf01IC391U",
       "sourceUrl": "https://www.instagram.com/p/DgNNn4SSzUA/"
     },
     {
@@ -92,7 +92,7 @@ window.MOREPICK_DATA = {
       "category": "생활템",
       "description": "손잡이에 물을 담아 버튼으로 분사하며 닦는 4in1 청소브러쉬 세트입니다. 창틀·욕실 타일·방충망처럼 좁은 곳을 닦기 좋고, 브러쉬 헤드를 바꿔 끼워 용도에 맞게 쓸 수 있습니다. 물은 한 번에 많이 담지 말고 뚜껑을 끝까지 닫아 주세요. 구매 전 판매자명 모어픽과 선택 옵션을 확인해 주세요.",
       "image": "./img/011.jpg",
-      "url": "https://smartstore.naver.com/more-pick/products/13894226527",
+      "url": "https://link.coupang.com/a/jf0Mg9yySO",
       "sourceUrl": "https://www.instagram.com/p/DgOnh3rSem5/"
     },
     {
@@ -101,7 +101,7 @@ window.MOREPICK_DATA = {
       "category": "정리수납",
       "description": "좁은 틈새에 세워 두는 바퀴형 슬림 수납장입니다. 세제·욕실용품처럼 자주 꺼내는 물건을 한 칸에 모아 두고 바퀴로 당겨 쓸 수 있어요. 구성·단수·치수와 사용 가능한 바닥 조건은 스마트스토어 상세에서 확인해 주세요.",
       "image": "./img/012.jpg",
-      "url": "https://smartstore.naver.com/more-pick/products/13868250019",
+      "url": "https://link.coupang.com/a/jf0OEZvce4",
       "sourceUrl": "https://www.threads.com/@dailytempick1/post/DgOv8G1ErzS"
     },
     {
@@ -119,7 +119,7 @@ window.MOREPICK_DATA = {
       "category": "주방템",
       "description": "싱크대 안쪽에 걸어 두고 수세미·행주·설거지 도구를 올려 두는 물빠짐 선반입니다. 물이 아래로 빠지도록 홈이 나 있고 스테인리스 재질이에요. 설치 가능한 수도꼭지 모양·폭과 구성은 스마트스토어 상세에서 확인해 주세요.",
       "image": "./img/014.jpg",
-      "url": "https://smartstore.naver.com/more-pick/products/13894234049",
+      "url": "https://link.coupang.com/a/jf0PEZcYJE",
       "sourceUrl": "https://www.threads.com/@dailytempick1/post/DgPpmpBkn_A"
     },
     {
@@ -128,7 +128,7 @@ window.MOREPICK_DATA = {
       "category": "계절템",
       "description": "창문·문틀 틈새에 붙여 겨울 외풍을 막는 접착식 문풍지입니다. 2m 길이 6개 구성이고, 붙이기 전에 틈새 폭과 붙일 면의 재질·먼지를 확인해 주세요. 구성·배송비는 스마트스토어 상세에서 확인해 주세요.",
       "image": "./img/015.jpg",
-      "url": "https://smartstore.naver.com/more-pick/products/13838918810",
+      "url": "https://link.coupang.com/a/jf0QGjAJ2G",
       "sourceUrl": "https://www.threads.com/@dailytempick1/post/DgT4bDPEp-n"
     },
     {
@@ -137,7 +137,7 @@ window.MOREPICK_DATA = {
       "category": "수납템",
       "description": "현관문 등 자성이 있는 철문에 자석으로 붙여 쓰는 2단 신발 정리대입니다. 너비는 40~73cm로 조절되고, 운동화는 위 칸에 슬리퍼는 아래 칸에 넣어 바닥을 비울 수 있어요. 나무·알루미늄·유리문에는 붙지 않으니 문 재질을 먼저 확인해 주세요. 구성·색상·배송비는 스마트스토어 상세에서 확인해 주세요.",
       "image": "./img/016.jpg",
-      "url": "https://smartstore.naver.com/more-pick/products/13838347874",
+      "url": "https://link.coupang.com/a/jf0RCYptlI",
       "sourceUrl": "https://www.instagram.com/p/DgR7tmyyvoc/"
     },
     {
@@ -146,7 +146,7 @@ window.MOREPICK_DATA = {
       "category": "계절템",
       "description": "앤틱 랜턴 안에서 눈이 내리는 크리스마스 워터볼 무드등입니다. 트리·눈사람·산타·천사 4종 중에 고르고, 크기는 5×5×14cm·무게 165g이에요. LED라 선 없이 켜지고, 배터리는 AG13 3개를 따로 사서 넣어야 합니다. 구성·색상·배송비는 스마트스토어 상세에서 확인해 주세요.",
       "image": "./img/017.jpg",
-      "url": "https://smartstore.naver.com/more-pick/products/13901796619",
+      "url": "https://link.coupang.com/a/jf0SP0tn64",
       "sourceUrl": "https://www.instagram.com/reel/DgUzQWTS1f-/"
     },
     {
@@ -155,7 +155,7 @@ window.MOREPICK_DATA = {
       "category": "수납템",
       "description": "접으면 거치대, 펴면 얇은 카드지갑이 되는 맥세이프 카드지갑 2개 세트입니다. 폰 뒤에 자석으로 붙이고, 카드는 안쪽에 넣어 다닐 수 있어요. 나무·실리콘처럼 자석이 약한 케이스에서는 붙는 힘이 떨어질 수 있습니다. 구성·색상·배송비는 스마트스토어 상세에서 확인해 주세요.",
       "image": "./img/018.jpg",
-      "url": "https://smartstore.naver.com/more-pick/products/13838457773",
+      "url": "https://link.coupang.com/a/jf0TYhB4Jo",
       "sourceUrl": "https://www.instagram.com/reel/DgXF-OcS6Yw/"
     },
     {
@@ -173,7 +173,7 @@ window.MOREPICK_DATA = {
       "category": "주방템",
       "description": "찻잔·머그를 올려 두는 대나무 티코스터 12개 세트입니다. 지름 약 8.5cm(안쪽 6cm)라 작은 찻잔부터 머그까지 올라가고, 다과 자리에 열두 개를 한 번에 깔 수 있어요. 대나무라 물에 젖은 채로 오래 두면 상할 수 있으니 쓴 뒤에는 말려서 보관해 주세요. 구성·배송비는 스마트스토어 상세에서 확인해 주세요.",
       "image": "./img/020.jpg",
-      "url": "https://smartstore.naver.com/more-pick/products/13914479719",
+      "url": "https://link.coupang.com/a/jf0UVqtLbM",
       "sourceUrl": "https://www.threads.com/@dailytempick1/post/DgbmrEvkh4u"
     },
     {
@@ -182,7 +182,7 @@ window.MOREPICK_DATA = {
       "category": "수납템",
       "description": "책 양옆에 세워 책이 밀리지 않게 잡아 주는 컬러 북엔드입니다. 2개 1세트 × 5세트, 총 10개 구성이라 책장 칸마다 나눠 쓸 수 있어요. 색상은 블랙·그린·블루·핑크 중 랜덤으로 오고, 두꺼운 책을 많이 세울 때는 한 세트를 책에 가까이 붙여 주세요. 구성·배송비는 스마트스토어 상세에서 확인해 주세요.",
       "image": "./img/021.jpg",
-      "url": "https://smartstore.naver.com/more-pick/products/13914479415",
+      "url": "https://link.coupang.com/a/jf0V1j9cjc",
       "sourceUrl": "https://www.threads.com/@dailytempick1/post/DgeLfK0EjWm"
     },
     {
@@ -200,7 +200,7 @@ window.MOREPICK_DATA = {
       "category": "욕실템",
       "description": "세면대 위에 모아 두는 욕실 4종 세트입니다. 디스펜서·칫솔꽂이·다용도컵·비누받침이 물받침대 하나에 올라가고, 색상은 화이트예요. 레진 소재라 미세한 스크래치·광택 차이가 있을 수 있는 B급 실속 상품입니다. 구성·배송은 스마트스토어 상세에서 확인해 주세요.",
       "image": "./img/023.jpg",
-      "url": "https://smartstore.naver.com/more-pick/products/13922852759",
+      "url": "https://link.coupang.com/a/jf0W3LtiTI",
       "sourceUrl": "https://www.threads.com/@dailytempick1/post/DggwihLEmCK"
     },
     {
@@ -218,7 +218,7 @@ window.MOREPICK_DATA = {
       "category": "겨울템",
       "description": "창틀·문틀에 찍찍이로 붙여 창 전체를 투명 비닐로 덮는 겨울 방풍 시트입니다. 뽁뽁이처럼 유리를 가리지 않아 바깥이 그대로 보이고, 한쪽을 떼었다 다시 붙여 환기할 수 있어요. 붙이기 전에 틀의 먼지를 닦고, 비닐이 팽팽하게 당겨지도록 위에서 아래로 붙이면 주름이 적습니다. 구성·치수·배송은 스마트스토어 상세에서 확인해 주세요.",
       "image": "./img/025.jpg",
-      "url": "https://smartstore.naver.com/more-pick/products/13873453007",
+      "url": "https://link.coupang.com/a/jf0X3r0wGy",
       "sourceUrl": ""
     },
     {
@@ -227,7 +227,7 @@ window.MOREPICK_DATA = {
       "category": "겨울템",
       "description": "USB에 꽂아 쓰는 55도 보온 컵받침대입니다. 컵을 올리면 자동으로 켜지고 빼면 꺼지며, 책상·주방 어디서든 캔커피·머그·분유병을 따뜻하게 유지해요. 컵은 포함되지 않고, 5V USB 어댑터에 연결해 평평한 바닥에 두고 씁니다. 색상은 그린·화이트·핑크 세 가지이고 구성·배송은 판매처 상세에서 확인해 주세요.",
       "image": "./img/026.jpg",
-      "url": "https://www.coupang.com/vp/products/6207914855?vendorItemId=96449298510",
+      "url": "https://link.coupang.com/a/jf00ItifQq",
       "sourceUrl": ""
     },
     {
@@ -236,7 +236,7 @@ window.MOREPICK_DATA = {
       "category": "수납템",
       "description": "수납장 안에 넣고 앞으로 당겨 쓰는 슬라이딩 수납함입니다. 깊은 수납장에서 뒤쪽에 있던 병·냄비를 앞으로 끌어와 한 번에 꺼낼 수 있고, 위로 겹쳐 두 단으로도 씁니다. 수납장 안쪽 폭·깊이를 미리 재서 고르시고, 무거운 냄비는 아래 칸에 두면 당길 때 편해요. 구성·치수·배송은 스마트스토어 상세에서 확인해 주세요.",
       "image": "./img/027.jpg",
-      "url": "https://smartstore.naver.com/more-pick/products/13849665725",
+      "url": "https://link.coupang.com/a/jf0ZgLnYnQ",
       "sourceUrl": ""
     }
   ]
