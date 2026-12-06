@@ -37,14 +37,16 @@ button,input{font:inherit;color:inherit}
 button{cursor:pointer;border:0;background:none}
 a{color:inherit}
 
-/* ── 최상단 쿠팡 파트너스 마퀴 바 ── */
+/* ── 최상단 쿠팡 파트너스 고지 띠 (다크 고정) ── */
 .notice{
   position:sticky;top:0;z-index:40;
   overflow:hidden;
-  background:linear-gradient(90deg,var(--bar2),var(--bar1) 55%,var(--bar2));
-  color:#3d2a2e;
-  height:40px;
+  background:#17151a;
+  color:#fff;
+  height:38px;
   display:flex;align-items:center;
+  -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 18px,#000 calc(100% - 18px),transparent 100%);
+  mask-image:linear-gradient(90deg,transparent 0,#000 18px,#000 calc(100% - 18px),transparent 100%);
 }
 .notice__track{
   display:flex;flex:0 0 auto;width:max-content;
@@ -53,8 +55,9 @@ a{color:inherit}
 }
 .notice__item{
   display:block;white-space:nowrap;
-  font-size:12.5px;font-weight:600;letter-spacing:-.2px;
-  padding:0 26px;
+  font-size:12px;font-weight:600;letter-spacing:-.2px;
+  color:#f5f3f4;
+  padding:0 28px;
 }
 @keyframes notice-scroll{
   from{transform:translate3d(0,0,0)}
@@ -121,8 +124,9 @@ a{color:inherit}
 
 .guide{
   margin:16px 0 0;text-align:center;
-  font-size:14.5px;color:var(--ink2);letter-spacing:-.3px;
+  font-size:14.5px;font-weight:600;color:var(--ink2);letter-spacing:-.3px;
 }
+.guide b{font-weight:800;color:#2f2428;letter-spacing:-.4px}
 .divider{
   height:0;border:0;border-top:1px dashed var(--line);
   margin:22px -16px 0;
@@ -287,8 +291,8 @@ body.spot-open{overflow:hidden}
 
 <div class="notice" role="note" aria-label="쿠팡 파트너스 안내">
   <div class="notice__track">
-    <span class="notice__item">📢 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</span>
-    <span class="notice__item" aria-hidden="true">📢 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</span>
+    <span class="notice__item">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</span>
+    <span class="notice__item" aria-hidden="true">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</span>
   </div>
 </div>
 
@@ -321,7 +325,7 @@ body.spot-open{overflow:hidden}
     <input id="search" type="search" placeholder="검색어를 입력하세요" autocomplete="off" aria-label="상품번호 또는 키워드 검색">
   </label>
 
-  <p class="guide">👆🏻 상품번호나 키워드로 검색해주세요 🩷</p>
+  <p class="guide">⬆️ 영상 댓글·캡션의 <b>&lt;제품명 또는 번호&gt;</b> 검색 ⬆️</p>
   <hr class="divider">
 
   <a class="banner" id="storeBanner" href="#" target="_blank" rel="noopener noreferrer" data-xkey-goal="스토어 배너" hidden>
@@ -643,7 +647,7 @@ window.addEventListener("popstate", syncFromUrl);
       track.append(c);
     }
     const half = track.scrollWidth / 2;
-    track.style.animationDuration = Math.round(half / 42) + "s";  // 약 42px/초
+    track.style.animationDuration = Math.round(half / 34) + "s";  // 약 34px/초 (읽기 좋은 속도)
   };
   fill();
   let t;
