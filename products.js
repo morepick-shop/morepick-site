@@ -229,6 +229,15 @@ window.MOREPICK_DATA = {
       "image": "./img/026.jpg",
       "url": "https://www.coupang.com/vp/products/6207914855?vendorItemId=96449298510",
       "sourceUrl": ""
+    },
+    {
+      "id": "027",
+      "name": "슬라이딩 팬트리 정리함 스택형 주방 수납 서랍",
+      "category": "수납템",
+      "description": "수납장 안에 넣고 앞으로 당겨 쓰는 슬라이딩 수납함입니다. 깊은 수납장에서 뒤쪽에 있던 병·냄비를 앞으로 끌어와 한 번에 꺼낼 수 있고, 위로 겹쳐 두 단으로도 씁니다. 수납장 안쪽 폭·깊이를 미리 재서 고르시고, 무거운 냄비는 아래 칸에 두면 당길 때 편해요. 구성·치수·배송은 스마트스토어 상세에서 확인해 주세요.",
+      "image": "./img/027.jpg",
+      "url": "https://smartstore.naver.com/more-pick/products/13849665725",
+      "sourceUrl": ""
     }
   ]
 };
