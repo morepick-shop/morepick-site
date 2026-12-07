@@ -254,6 +254,15 @@ window.MOREPICK_DATA = {
       "description": "TV 모양 거치대 뒤에 스마트폰을 꽂으면 화면이 확대돼 보이는 레트로 감성 거치대입니다. 안테나·다이얼·나무결 마감이라 쓰지 않을 때도 소품처럼 놓아둘 수 있고, 주방이나 책상에서 폰을 세워 두고 영상·레시피를 볼 때 편해요. 화면 배율·사용 가능한 폰 두께·구성·배송은 판매처 상세에서 확인해 주세요.",
       "image": "./img/029.jpg",
       "url": "https://link.coupang.com/a/jgscLn2s4O"
+    },
+    {
+      "id": "030",
+      "name": "SOYES XS19 미니 안드로이드 스마트폰 3.88인치 (2GB·16GB·2000mAh)",
+      "category": "생활템",
+      "description": "손바닥에 올라오는 3.88인치 초소형 안드로이드 스마트폰입니다. 듀얼 SIM·3G 네트워크·2GB RAM·16GB 저장공간·2000mAh 배터리 구성이며, 전화·문자·유튜브·사진 촬영 등 기본 기능을 쓸 수 있어요. 색상은 판매처 옵션에서 고를 수 있고, 통신 방식과 개통 가능 여부·구성·배송은 판매처 상세에서 확인해 주세요.",
+      "image": "./img/030.jpg",
+      "url": "https://link.coupang.com/a/jhxm8VXhwO",
+      "sourceUrl": "https://www.instagram.com/reel/DgoyJqXyoBt/"
     }
   ]
 };
