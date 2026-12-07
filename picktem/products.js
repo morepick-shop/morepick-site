@@ -40,6 +40,15 @@ window.PICKTEMNOTE_DATA = {
       "image": "./img/004.jpg",
       "url": "https://link.coupang.com/a/jhdwfwVErI",
       "sourceUrl": "https://youtube.com/shorts/2c_SzW6JREE"
+    },
+{
+      "id": "005",
+      "name": "에이펙셀 18X 휴대폰 망원렌즈 + 삼각대 세트",
+      "category": "신박템",
+      "keywords": "폰망원렌즈 휴대폰망원렌즈 콘서트망원경 폰카메라렌즈 망원렌즈",
+      "description": "폰 카메라 앞에 렌즈를 살짝 대고 돌리면 착 하고 고정되는 18배율 망원렌즈예요. 멀리 있는 등대·새·무대가 화면 안에서 큼직하게 잡히고, 작은 삼각대에 올려두면 손떨림 없이 담을 수 있어요. 콘서트·여행·산책처럼 멀리 있는 걸 당겨 찍고 싶은 날 쓰기 좋고, 가방에 넣어 다니기 부담 없는 크기입니다. 구성·배송은 쿠팡 상품 상세에서 확인해 주세요.",
+      "image": "./img/005.jpg",
+      "url": "https://link.coupang.com/a/jhBaymj9X3"
     }
   ]
 };
