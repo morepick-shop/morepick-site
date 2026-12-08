@@ -263,6 +263,15 @@ window.MOREPICK_DATA = {
       "image": "./img/030.jpg",
       "url": "https://link.coupang.com/a/jhxm8VXhwO",
       "sourceUrl": "https://www.instagram.com/reel/DgoyJqXyoBt/"
+    },
+    {
+      "id": "031",
+      "name": "DIY세상 손찍고 발찍고 손발조형액자 풀세트 (화이트)",
+      "category": "육아템",
+      "description": "점토에 아기 손·발을 찍어 액자로 남기는 DIY 풀세트입니다. 찍은 손발이 굳으면 산타·루돌프처럼 꾸미고 아기 사진과 함께 액자에 넣어 완성해요. 구성·색상·배송은 판매처 상세에서 확인해 주세요.",
+      "image": "./img/031.png",
+      "url": "https://link.coupang.com/a/jiYs6Evgom",
+      "sourceUrl": "https://www.instagram.com/reel/DgrDAU9SZSz/"
     }
   ]
 };
