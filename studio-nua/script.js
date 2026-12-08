@@ -126,6 +126,8 @@
 
   function buildSummary() {
     var lines = ['[스튜디오 누아 문의]'];
+    var svc = doc.querySelector('input[name="service"]:checked');
+    if (svc) lines.push('서비스: ' + svc.value);
     lines.push('업체명/성함: ' + val('f-name'));
     lines.push('연락처: ' + val('f-phone'));
     if (val('f-industry')) lines.push('업종/유형: ' + val('f-industry'));
@@ -258,6 +260,30 @@
       done.hidden = true;
     }
   }
+
+  /* ---------- track CTAs: ① 영상 / ② 홈페이지 / ③ 세트별 문의 동선 ---------- */
+  var trackMap = {
+    video: '영상 제작 (12초 · 5만 원)',
+    web: '홈페이지 제작',
+    set: '홈페이지 + 영상 세트'
+  };
+  var trackLines = {
+    video: '[서비스] 영상 제작 — 12초 브랜드 홍보 영상 1편 (5만 원 · 수정 2회)',
+    web: '[서비스] 홈페이지 제작 — 랜딩 원페이지부터',
+    set: '[서비스] 세트 — 홈페이지 + 홍보 영상 2편 (590,000원)'
+  };
+  var trackLinks = doc.querySelectorAll('[data-track]');
+  [].forEach.call(trackLinks, function (el) {
+    el.addEventListener('click', function () {
+      var key = el.getAttribute('data-track');
+      var want = trackMap[key];
+      if (want) {
+        var inputs = doc.querySelectorAll('input[name="service"]');
+        [].forEach.call(inputs, function (i) { i.checked = i.value === want; });
+      }
+      if (trackLines[key]) setTaggedLine('서비스', trackLines[key]);
+    });
+  });
 
   /* ---------- free diagnosis CTA ---------- */
   var diagCta = doc.getElementById('diagCta');
@@ -460,28 +486,19 @@
     setCalcStep(1);
   }
 
-  /* ---------- hero reel: two films, one screen ---------- */
-  (function heroReel() {
+  /* ---------- hero film: one screen, sound on demand ---------- */
+  (function heroFilm() {
     var hero = doc.getElementById('top');
-    var stage = hero ? hero.querySelector('.hero__stage') : null;
-    if (!hero || !stage) return;
-
-    var films = [].slice.call(hero.querySelectorAll('.hero__video'));
-    var ambs = [].slice.call(hero.querySelectorAll('.hero__amb'));
-    var tabs = [].slice.call(hero.querySelectorAll('.hero__tab'));
+    if (!hero) return;
+    var film = doc.getElementById('heroFilm');
+    var amb = doc.getElementById('heroAmb');
     var soundBtn = hero.querySelector('.hero__sound');
-    var bars = tabs.map(function (t) { return t.querySelector('.hero__tab-bar > span'); });
-    if (films.length < 2) return;
+    if (!film) return;
 
-    var current = 0;
     var soundOn = false;
-    var userPicked = false;
-    var inView = true;
-    /* the blurred ambient only exists on wide screens; phones never fetch it */
+    var heldByUser = false;
     var wide = window.matchMedia('(min-width: 981px)').matches;
-    if (!wide) {
-      ambs.forEach(function (v) { v.preload = 'none'; v.pause(); });
-    }
+    if (!wide && amb) { amb.preload = 'none'; amb.pause(); }
 
     function play(v) {
       var p = v.play();
@@ -489,25 +506,8 @@
     }
 
     function paint() {
-      films.forEach(function (v, i) {
-        var on = i === current;
-        v.classList.toggle('is-active', on);
-        v.muted = !(on && soundOn);
-        if (!on) { v.pause(); }
-        else if (inView) { play(v); }
-      });
-      ambs.forEach(function (v, i) {
-        if (!wide) return;
-        var on = i === current;
-        v.classList.toggle('is-on', on);
-        if (on) { play(v); } else { v.pause(); }
-      });
-      tabs.forEach(function (t, i) {
-        var on = i === current;
-        t.classList.toggle('is-active', on);
-        t.setAttribute('aria-pressed', on ? 'true' : 'false');
-      });
-      bars.forEach(function (b, i) { if (b) b.style.width = i === current ? b.style.width : '0%'; });
+      film.muted = !soundOn;
+      if (amb) amb.muted = true;
       if (soundBtn) {
         soundBtn.setAttribute('aria-pressed', soundOn ? 'true' : 'false');
         var label = soundBtn.querySelector('span');
@@ -515,78 +515,54 @@
       }
     }
 
-    function activate(i, byUser) {
-      current = (i + films.length) % films.length;
-      if (byUser) userPicked = true;
-      films[current].currentTime = 0;
-      if (films[current].preload !== 'auto') { films[current].preload = 'auto'; films[current].load(); }
-      paint();
-    }
-
-    tabs.forEach(function (t, i) {
-      t.addEventListener('click', function () { activate(i, true); });
-    });
-
-    films.forEach(function (v, i) {
-      v.addEventListener('click', function () {
-        if (v.paused) { play(v); } else { v.pause(); }
-      });
-      v.addEventListener('timeupdate', function () {
-        var bar = bars[i];
-        if (!bar || i !== current) return;
-        var d = v.duration || 12;
-        bar.style.width = Math.min(100, (v.currentTime / d) * 100).toFixed(1) + '%';
-      });
-      /* auto-advance the showreel until the visitor picks one */
-      v.addEventListener('ended', function () {
-        if (userPicked) { activate(i, false); return; }
-        activate((i + 1) % films.length, false);
-      });
-    });
-
     if (soundBtn) {
       soundBtn.addEventListener('click', function () {
         soundOn = !soundOn;
-        films.forEach(function (v) { v.muted = true; });
+        heldByUser = false;
         paint();
+        if (soundOn) play(film);
+        else film.muted = true;
       });
     }
 
-    if ('IntersectionObserver' in window) {
-      var io = new IntersectionObserver(function (entries) {
-        entries.forEach(function (e) {
-          inView = e.isIntersecting;
-          films.forEach(function (v) { if (inView && v.classList.contains('is-active')) play(v); else v.pause(); });
-          if (wide) { ambs.forEach(function (v) { if (inView && v.classList.contains('is-on')) play(v); else v.pause(); }); }
-        });
-      }, { threshold: 0.15 });
-      io.observe(hero);
+    film.addEventListener('click', function () {
+      if (film.paused) { heldByUser = false; play(film); }
+      else { heldByUser = true; film.pause(); }
+    });
+
+    function ambientOn() {
+      if (wide && amb && !reduceMotion && !doc.hidden) play(amb);
     }
 
     if (reduceMotion) {
-      films.forEach(function (v) { v.pause(); v.currentTime = 0; });
-      ambs.forEach(function (v) { v.pause(); });
+      film.pause();
+      film.currentTime = 0;
+      if (amb) amb.pause();
+      paint();
     } else {
       paint();
-      /* prepare the second film (and the ambient on desktop) in the background */
-      window.setTimeout(function () {
-        var mode = wide ? 'auto' : 'metadata';
-        var targets = [films[1]].concat(wide ? ambs : []);
-        targets.forEach(function (v) {
-          if (!v) return;
-          if (v.preload !== mode) { v.preload = mode; v.load(); }
-          if (v.classList.contains('is-on') && inView) play(v);
-        });
-      }, 2400);
-    }
-
-    /* keep the switcher honest if the browser pauses the film on its own */
-    doc.addEventListener('visibilitychange', function () {
-      if (!doc.hidden && inView && !reduceMotion) {
-        var v = films[current];
-        if (v && v.paused) play(v);
+      ambientOn();
+      if ('IntersectionObserver' in window) {
+        var heroIo = new IntersectionObserver(function (entries) {
+          entries.forEach(function (e) {
+            if (e.isIntersecting) {
+              if (!heldByUser) play(film);
+              ambientOn();
+            } else {
+              film.pause();
+              if (amb) amb.pause();
+            }
+          });
+        }, { threshold: 0.15 });
+        heroIo.observe(hero);
       }
-    });
+      doc.addEventListener('visibilitychange', function () {
+        if (!doc.hidden && !heldByUser) { play(film); ambientOn(); }
+        else if (amb) amb.pause();
+      });
+      /* one retry: the first autoplay can be refused while the document is still loading */
+      window.setTimeout(function () { if (!heldByUser && film.paused) play(film); }, 1200);
+    }
   })();
 
   /* ---------- film samples: sound toggle + play while in view ---------- */
