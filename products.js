@@ -281,6 +281,15 @@ window.MOREPICK_DATA = {
       "image": "./img/032.jpg",
       "url": "https://link.coupang.com/a/jkyldANKpg",
       "sourceUrl": "https://www.tiktok.com/@weareooly/video/7678456338585783582"
+    },
+    {
+      "id": "033",
+      "name": "버블 거품펜 3D 아트 세트 (버튼을 누르면 거품이 나오는 입체 그림펜)",
+      "category": "육아템",
+      "description": "펜 끝에서 거품이 나와 창문·유리·칠판에 그대로 그려지는 거품 그림펜입니다. 거품을 쌓아 올리면 성·공룡처럼 입체 모양이 되고, 물로 씻겨 손에 묻어도 부담이 적어요. 구성 색상 수·리필 여부·사용 연령·배송은 판매처 상세에서 확인해 주세요. 영상 속 다른 색상·소품은 포함되지 않을 수 있습니다.",
+      "image": "./img/033.jpg",
+      "url": "https://www.coupang.com/np/search?q=3D%20%EB%B2%84%EB%B8%94%ED%8E%9C%20%EA%B1%B0%ED%92%88%20%EC%BA%90%EB%A6%AD%ED%84%B0",
+      "sourceUrl": "https://www.instagram.com/p/DguXpYOSvJz/"
     }
   ]
 };
