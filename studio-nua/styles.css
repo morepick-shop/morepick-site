@@ -3174,3 +3174,19 @@ button, input, select, textarea { font: inherit; color: inherit; }
 /* ---------- contact: business mail ---------- */
 .contact__meta a { border-bottom: 1px solid rgba(18, 16, 14, 0.25); transition: border-color 0.3s var(--ease); }
 .contact__meta a:hover { border-bottom-color: var(--paper-ink); }
+
+/* ---------- film samples: four cards side by side ---------- */
+.films__grid--four {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(14px, 1.8vw, 26px);
+}
+.films__grid--four .film--stack .film__body .case__title { font-size: clamp(0.98rem, 1.2vw, 1.12rem); }
+.films__grid--four .film--stack .film__body .case__desc { font-size: 0.76rem; }
+@media (max-width: 1180px) {
+  .films__grid--four { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(20px, 2.6vw, 30px); }
+  .films__grid--four .film--stack .film__body .case__desc { font-size: 0.8rem; }
+}
+@media (max-width: 640px) {
+  .films__grid--four { grid-template-columns: minmax(0, 1fr); gap: 34px; }
+  .films__grid--four .film--stack .film__body .case__title { font-size: 1.06rem; }
+}
