@@ -211,7 +211,7 @@ window.MOREPICK_DATA = {
       "image": "./img/024.jpg",
       "url": "https://link.coupang.com/a/jcKKvysLvg",
       "sourceUrl": ""
-    }    ,
+    },
     {
       "id": "025",
       "name": "현관문 창문 방풍비닐 겨울 외풍차단 틈새 바람막이",
@@ -272,6 +272,15 @@ window.MOREPICK_DATA = {
       "image": "./img/031.png",
       "url": "https://link.coupang.com/a/jiYs6Evgom",
       "sourceUrl": "https://www.instagram.com/reel/DgrDAU9SZSz/"
+    },
+    {
+      "id": "032",
+      "name": "3D 퍼피 팝콘펜 12색 세트 (열을 가하면 부풀어 오르는 입체 그림펜)",
+      "category": "육아템",
+      "description": "색칠한 그림에 드라이기나 히트건으로 열을 가하면 몽글몽글 부풀어 올라 입체가 되는 12색 팝콘펜 세트입니다. 손으로 누르면 말랑해서 아이들이 만지작거리기 좋고, 크리스마스 카드·선물 포장·방학 집콕놀이로 쓰기 좋아요. 색상 구성·건조 시간·사용 연령·배송은 판매처 상세에서 확인해 주세요.",
+      "image": "./img/032.jpg",
+      "url": "https://link.coupang.com/a/jkyldANKpg",
+      "sourceUrl": "https://www.tiktok.com/@weareooly/video/7678456338585783582"
     }
   ]
 };
