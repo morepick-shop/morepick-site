@@ -3190,3 +3190,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
   .films__grid--four { grid-template-columns: minmax(0, 1fr); gap: 34px; }
   .films__grid--four .film--stack .film__body .case__title { font-size: 1.06rem; }
 }
+
+.films__grid--four .film--stack { height: 100%; }
+.films__grid--four .film--stack .film__body { display: flex; flex-direction: column; flex: 1; }
+.films__grid--four .film--stack .film__body .case__facts { margin-top: auto; padding-top: 18px; }
