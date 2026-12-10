@@ -301,5 +301,15 @@ window.MOREPICK_DATA = {
       "url": "https://link.coupang.com/a/jmbg75d9G0",
       "sourceUrl": "https://www.instagram.com/reel/DgtYxDkElJ4/"
     }
+,
+    {
+      "id": "035",
+      "name": "우드노크 원목 USB콘센트 충전형 틈새수납장 (월넛, 2단)",
+      "category": "수납·정리",
+      "description": "폭이 좁은 2단 틈새수납장으로 소파 뒤나 침대 옆 좁은 틈에 그대로 들어갑니다. 상판에 콘센트와 USB 포트가 자리 잡혀 있어 앉은 자리에서 바로 충전할 수 있고, 책·화분·작은 조명을 올려두기 좋아요. 바닥 자리를 쓰지 않아 거실이 넓어 보입니다. 조립 방식·정확한 치수·색상·배송은 판매처 상세에서 확인해 주세요. 영상 속 제품과 실제 판매 상품은 다를 수 있습니다.",
+      "image": "./img/035.jpg",
+      "url": "https://link.coupang.com/a/jmMpMLyXcW",
+      "sourceUrl": "https://www.instagram.com/p/Dgw7ULrSKml/"
+    }
   ]
 };
