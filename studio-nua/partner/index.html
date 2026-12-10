@@ -103,6 +103,12 @@ ul, ol { padding: 0; list-style: none; }
     radial-gradient(60% 60% at 8% 100%, rgba(198, 166, 121, 0.07), transparent 70%);
 }
 .hero__in { position: relative; }
+.hero__grid { display: grid; grid-template-columns: minmax(0, 1fr) 268px; align-items: end; gap: clamp(28px, 4vw, 64px); }
+.hero__visual { min-width: 0; }
+.hero__visual img { width: 100%; height: auto; border: 1px solid var(--line); }
+.hero__visual figcaption { margin-top: 10px; font-size: 0.66rem; letter-spacing: 0.14em; color: var(--stone-dim); }
+.hero__visual b { display: block; margin-bottom: 3px; font-weight: 400; font-size: 0.72rem; letter-spacing: 0.18em; color: var(--sand); }
+@media (max-width: 1000px) { .hero__grid { grid-template-columns: minmax(0, 1fr); } .hero__visual { display: none; } }
 .eyebrow { display: flex; align-items: center; gap: 14px; font-size: 0.64rem; letter-spacing: 0.3em; color: var(--sand); }
 .eyebrow i { width: 40px; height: 1px; background: var(--sand); display: block; }
 .hero__title {
@@ -216,7 +222,7 @@ ul, ol { padding: 0; list-style: none; }
 .sample-block--film { display: flex; flex-direction: column; }
 .filmstrip { display: flex; gap: 8px; margin-top: 18px; }
 .filmstrip figure { flex: 1 1 0; min-width: 0; }
-.filmstrip img { width: 100%; aspect-ratio: 9 / 16; object-fit: cover; border: 1px solid var(--line); }
+.filmstrip img { width: 100%; height: auto; aspect-ratio: 9 / 16; object-fit: cover; border: 1px solid var(--line); }
 .filmstrip figcaption { margin-top: 8px; font-size: 0.62rem; letter-spacing: 0.12em; color: var(--stone-dim); }
 @media (max-width: 860px) {
   .samples { grid-template-columns: minmax(0, 1fr); }
@@ -293,6 +299,8 @@ ul, ol { padding: 0; list-style: none; }
 
   <section class="hero">
     <div class="shell hero__in">
+      <div class="hero__grid">
+      <div class="hero__copy">
       <p class="eyebrow"><i aria-hidden="true"></i>B2B PARTNER PROGRAM — SEOUL</p>
       <h1 class="hero__title">클라이언트 일은 대표님이,<br><em>제작은 누아가.</em></h1>
       <p class="hero__serif">A production desk for agencies.</p>
@@ -307,6 +315,13 @@ ul, ol { padding: 0; list-style: none; }
         <a class="btn btn--light" href="mailto:studionua.kr@gmail.com?subject=%5B%ED%8C%8C%ED%8A%B8%EB%84%88%5D%20%EB%8B%A8%EA%B0%80%ED%91%9C%C2%B7%EC%83%98%ED%94%8C%20%EC%9A%94%EC%B2%AD">메일로 단가표·샘플 요청 <span aria-hidden="true">→</span></a>
         <a class="btn btn--ghost" href="sms:+821022947561">문자로 바로 문의</a>
         <a class="btn btn--ghost" href="#samples">샘플 먼저 보기</a>
+      </div>
+      </div>
+
+      <figure class="hero__visual">
+        <img src="../assets/video/oat-oak-poster.jpg" alt="OAT &amp; OAK 카페 브랜드 필름 12초 샘플 포스터" width="720" height="1280" fetchpriority="high">
+        <figcaption><b>OAT &amp; OAK — 12초</b>클라이언트에게 그대로 보여주실 수 있는 샘플입니다.</figcaption>
+      </figure>
       </div>
 
       <ul class="hero__facts" aria-label="파트너 기본 조건">
