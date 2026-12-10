@@ -291,5 +291,15 @@ window.MOREPICK_DATA = {
       "url": "https://link.coupang.com/a/jkyldANKpg",
       "sourceUrl": "https://www.instagram.com/p/DguXpYOSvJz/"
     }
+,
+    {
+      "id": "034",
+      "name": "초강력 반사 거울 페인트 크롬 (300g, 실버 미러)",
+      "category": "집꾸미기",
+      "description": "바르면 은빛으로 반짝이고 마르면 거울처럼 비치는 미러 크롬 페인트입니다. 롤러로 벽에, 붓으로 문틀·가구에 칠할 수 있고 낡은 문짝 리폼에도 씁니다. 남은 자국은 마르기 전에 닦아내면 되고, 칠하는 두께·건조 시간·구성·배송은 판매처 상세에서 확인해 주세요. 영상 속 다른 색상·소품은 포함되지 않을 수 있습니다.",
+      "image": "./img/034.jpg",
+      "url": "https://link.coupang.com/a/jmbg75d9G0",
+      "sourceUrl": "https://www.instagram.com/reel/DgtYxDkElJ4/"
+    }
   ]
 };
