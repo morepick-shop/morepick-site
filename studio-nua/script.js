@@ -104,6 +104,7 @@
   var done = doc.getElementById('formDone');
   var summary = doc.getElementById('formSummary');
   var smsLink = doc.getElementById('smsLink');
+  var mailLink = doc.getElementById('mailLink');
   var copyBtn = doc.getElementById('copyBtn');
   var editBtn = doc.getElementById('editBtn');
 
@@ -174,6 +175,11 @@
       var text = buildSummary();
       summary.textContent = text;
       smsLink.href = 'sms:' + PHONE + '?&body=' + encodeURIComponent(text);
+      if (mailLink) {
+        var svcChecked = doc.querySelector('input[name="service"]:checked');
+        var subject = '[스튜디오 누아 문의] ' + (val('f-name') || '문의') + (svcChecked ? ' · ' + svcChecked.value : '');
+        mailLink.href = 'mailto:studionua.kr@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(text);
+      }
 
       form.hidden = true;
       done.hidden = false;
@@ -498,6 +504,12 @@
     var soundOn = false;
     var heldByUser = false;
     var wide = window.matchMedia('(min-width: 981px)').matches;
+    if (!wide) {
+      [film, amb].forEach(function (v) {
+        var m = v && v.getAttribute('data-mobile-src');
+        if (m) v.src = m;
+      });
+    }
     if (!wide && amb) { amb.preload = 'none'; amb.pause(); }
 
     function play(v) {

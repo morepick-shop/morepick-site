@@ -1224,7 +1224,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
   font-size: 2.4rem;
   line-height: 0.8;
   color: transparent;
-  -webkit-text-stroke: 1px rgba(243, 238, 229, 0.16);
+  -webkit-text-stroke: 1px rgba(243, 238, 229, 0.42);
 }
 .step h3 {
   font-size: 1.12rem;
@@ -3194,3 +3194,95 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .films__grid--four .film--stack { height: 100%; }
 .films__grid--four .film--stack .film__body { display: flex; flex-direction: column; flex: 1; }
 .films__grid--four .film--stack .film__body .case__facts { margin-top: auto; padding-top: 18px; }
+
+/* ==========================================================================
+   2026-12-11 · B2B partner link · film spec line · featured set film
+   ========================================================================== */
+.nav__link--partner { color: var(--sand); }
+.nav__link--partner::after { background: var(--sand); }
+.nav__link--partner:hover { color: var(--paper); }
+
+.footer__partner { margin-top: 4px; color: var(--sand); }
+.footer__nav a.footer__partner:hover { color: var(--paper); }
+
+.films__spec {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 14px;
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line-soft);
+  font-size: 0.76rem;
+  color: var(--stone);
+}
+.films__spec span {
+  font-size: 0.6rem;
+  letter-spacing: 0.22em;
+  color: var(--sand);
+}
+
+.film-feature {
+  display: grid;
+  grid-template-columns: minmax(0, 290px) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(22px, 3.4vw, 52px);
+  margin-top: clamp(30px, 3.6vw, 46px);
+  padding: clamp(16px, 2vw, 26px);
+  border: 1px solid var(--line);
+  background:
+    radial-gradient(120% 90% at 8% 0%, rgba(198, 166, 121, 0.10), transparent 60%),
+    linear-gradient(180deg, rgba(243, 238, 229, 0.035), transparent 70%);
+}
+.film-feature__media { min-width: 0; }
+.film-feature__title {
+  font-family: var(--serif);
+  font-size: clamp(1.8rem, 2.8vw, 2.4rem);
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  line-height: 1.1;
+}
+.film-feature__title span {
+  display: block;
+  margin-top: 10px;
+  font-family: var(--font);
+  font-size: 0.68rem;
+  font-weight: 300;
+  letter-spacing: 0.22em;
+  color: var(--stone-dim);
+}
+.film-feature__desc {
+  margin-top: 16px;
+  max-width: 58ch;
+  font-size: 0.9rem;
+  line-height: 1.85;
+  color: var(--stone);
+}
+.film-feature__desc b { color: var(--text); font-weight: 400; }
+.film-feature .case__facts { margin-top: 20px; max-width: 560px; }
+.film-feature__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 22px;
+}
+@media (max-width: 860px) {
+  .film-feature { grid-template-columns: minmax(0, 1fr); }
+  .film-feature__media .film__frame { max-width: 270px; }
+}
+@media (max-width: 560px) {
+  .film-feature__actions .btn { width: 100%; }
+}
+
+.contact__partner {
+  margin-top: 24px;
+  padding-top: 18px;
+  border-top: 1px solid rgba(18, 16, 14, 0.12);
+  font-size: 0.82rem;
+  line-height: 1.8;
+  color: #4a443b;
+}
+.contact__partner a {
+  color: var(--paper-ink);
+  border-bottom: 1px solid rgba(198, 166, 121, 0.85);
+}
