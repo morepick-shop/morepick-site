@@ -303,6 +303,15 @@ window.MOREPICK_DATA = {
     }
 ,
     {
+      "id": "037",
+      "name": "빔프로젝션 무소음 LED 탁상시계 (미러, 날짜·온도 표시)",
+      "category": "침실·생활가전",
+      "description": "거울처럼 반사되는 LED 탁상시계입니다. 상단 손잡이로 투사 각도를 돌리면 시간이 벽이나 천장에 크게 비쳐서, 밤에 폰을 켜지 않고도 시간을 확인할 수 있어요. 밝기 조절과 알람이 있고, 날짜·온도가 함께 표시되며 째깍 소리 없이 조용합니다. 전원 방식(USB·건전지)·색상·구성·배송은 판매처 상세에서 확인해 주세요. 영상 속 제품과 실제 판매 상품은 다를 수 있습니다.",
+      "image": "./img/037.jpg",
+      "url": "https://link.coupang.com/a/jorFeKcb6a",
+      "sourceUrl": "https://www.instagram.com/p/DgzhnROSLiI/"
+    },
+    {
       "id": "036",
       "name": "차량 뒷유리 LED 픽셀 전광판 (플렉시블, 앱·리모컨 제어)",
       "category": "시즌·차량",
