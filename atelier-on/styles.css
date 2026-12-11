@@ -251,8 +251,16 @@ body::after{
 .hero__veil{
   position:absolute;inset:0;z-index:-1;
   background:
-    linear-gradient(180deg, rgba(11,10,8,.55) 0%, rgba(14,12,10,.18) 12%, rgba(14,12,10,.05) 32%, rgba(14,12,10,.16) 60%, rgba(11,10,8,.76) 100%),
+    linear-gradient(180deg, rgba(11,10,8,.52) 0%, rgba(14,12,10,.16) 12%, rgba(14,12,10,.06) 28%, rgba(14,12,10,.46) 56%, rgba(11,10,8,.88) 100%),
     radial-gradient(120% 80% at 78% 22%, rgba(0,0,0,0) 42%, rgba(0,0,0,.22) 100%);
+}
+@media (min-width:900px){
+  .hero__veil{
+    background:
+      linear-gradient(92deg, rgba(11,10,8,.62) 0%, rgba(11,10,8,.4) 26%, rgba(11,10,8,.12) 50%, rgba(11,10,8,0) 66%),
+      linear-gradient(180deg, rgba(11,10,8,.52) 0%, rgba(14,12,10,.16) 12%, rgba(14,12,10,.06) 28%, rgba(14,12,10,.46) 56%, rgba(11,10,8,.88) 100%),
+      radial-gradient(120% 80% at 78% 22%, rgba(0,0,0,0) 42%, rgba(0,0,0,.22) 100%);
+  }
 }
 
 .hero__inner{
@@ -297,7 +305,8 @@ body::after{
   font-weight:300;
   line-height:1.85;
   letter-spacing:-.005em;
-  color:rgba(246,242,233,.82);
+  color:rgba(246,242,233,.9);
+  text-shadow:0 1px 18px rgba(11,10,8,.45);
 }
 
 .hero__actions{

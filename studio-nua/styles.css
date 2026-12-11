@@ -45,6 +45,8 @@ body {
   font-size: clamp(15px, 0.4vw + 14px, 16.5px);
   line-height: 1.7;
   letter-spacing: -0.012em;
+  word-break: keep-all;
+  overflow-wrap: break-word;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   overflow-x: hidden;
@@ -879,42 +881,106 @@ button, input, select, textarea { font: inherit; color: inherit; }
   letter-spacing: -0.01em;
 }
 
-/* ---------- WORK: sample 02·03 cards ---------- */
+/* ---------- WORK: 3 sample cards ---------- */
 .cases {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: clamp(34px, 4.4vw, 60px) clamp(20px, 2.8vw, 36px);
-  margin-top: clamp(54px, 6.4vw, 92px);
+  grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+  gap: clamp(34px, 4.4vw, 60px) clamp(20px, 2.6vw, 34px);
+  margin-top: clamp(48px, 5.6vw, 78px);
+  align-items: start;
 }
 .case-card {
   display: flex;
   flex-direction: column;
-  padding-top: clamp(24px, 2.8vw, 38px);
-  border-top: 1px solid var(--line);
 }
+
+.case-card__frame {
+  position: relative;
+  margin-bottom: clamp(26px, 2.6vw, 34px);
+}
+
 .case-card__media {
   position: relative;
   display: block;
   overflow: hidden;
+  background: #0a0908;
+  border: 1px solid var(--line-soft);
+  transition: border-color 0.5s var(--ease);
 }
 .case-card__shot {
+  display: block;
   width: 100%;
-  border: 1px solid var(--line-soft);
-  transition: border-color 0.5s var(--ease), transform 0.9s var(--ease);
+  height: auto;
+  transition: transform 0.9s var(--ease), filter 0.5s var(--ease);
+  filter: brightness(0.96);
 }
-.case-card:hover .case-card__shot {
-  border-color: rgba(198, 166, 121, 0.32);
-  transform: scale(1.012);
+.case-card:hover .case-card__media { border-color: rgba(198, 166, 121, 0.34); }
+.case-card:hover .case-card__shot { transform: scale(1.028); filter: brightness(1); }
+
+.case-card__live {
+  position: absolute;
+  right: 12px;
+  top: 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 10px;
+  background: rgba(11, 10, 9, 0.72);
+  border: 1px solid rgba(198, 166, 121, 0.55);
+  color: var(--sand);
+  font-size: 0.6rem;
+  letter-spacing: 0.2em;
+  backdrop-filter: blur(6px);
+  transition: background 0.4s var(--ease), color 0.4s var(--ease);
 }
-.case-card__body { padding-top: clamp(22px, 2.4vw, 30px); }
-.case-card .case__title { font-size: clamp(1.45rem, 1.9vw, 1.72rem); }
+.case-card:hover .case-card__live { background: var(--sand); color: var(--ink); }
+
+.case-card__phone {
+  position: absolute;
+  right: 14px;
+  bottom: -18px;
+  width: 21%;
+  height: auto;
+  border: 4px solid #17150f;
+  border-radius: 12px;
+  box-shadow: 0 22px 44px -18px rgba(0, 0, 0, 0.9);
+  transition: transform 0.8s var(--ease);
+}
+.case-card:hover .case-card__phone { transform: translateY(-6px); }
+
+.case-card__body {
+  border-top: 1px solid var(--line);
+  padding-top: clamp(18px, 2vw, 24px);
+}
+.case-card .case__no { margin-bottom: 12px; font-size: 0.6rem; }
+.case-card .case__title { font-size: clamp(1.4rem, 1.9vw, 1.68rem); }
 .case-card .case__title span { margin-top: 8px; font-size: 0.66rem; letter-spacing: 0.18em; }
-.case-card .case__desc { margin-top: 16px; font-size: 0.86rem; line-height: 1.8; }
+
+.case-card__point {
+  margin-top: 18px;
+  font-size: 0.9rem;
+  line-height: 1.78;
+  color: var(--text);
+}
+.case-card__point > span {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 0.6rem;
+  letter-spacing: 0.22em;
+  color: var(--sand);
+}
+
 .case-card .case__facts { margin-top: 20px; }
-.case-card .case__facts div { padding: 9px 0; }
-.case-card .case__facts dd { font-size: 0.79rem; }
-.case-card .case__link { margin-top: 22px; font-size: 0.82rem; }
-.case-card .case__note { margin-top: 12px; font-size: 0.66rem; }
+.case-card .case__facts div { padding: 9px 0; gap: 14px; }
+.case-card .case__facts dd { font-size: 0.8rem; }
+.case-card .case__link { margin-top: 22px; font-size: 0.84rem; }
+.case-card .case__note { margin-top: 12px; font-size: 0.68rem; }
+
+@media (max-width: 1000px) {
+  /* 3장을 한 줄에 밀어넣지 않고, 태블릿부터는 한 장씩 크게 */
+  .cases { grid-template-columns: minmax(0, 1fr); gap: clamp(36px, 5vw, 52px); }
+  .case-card__phone { width: 18%; right: 12px; bottom: -14px; }
+}
 
 .slots__note {
   margin-top: clamp(28px, 3.4vw, 40px);
@@ -1172,15 +1238,16 @@ button, input, select, textarea { font: inherit; color: inherit; }
   gap: 14px clamp(20px, 3vw, 48px);
 }
 .terms__grid div {
-  display: flex;
+  display: grid;
+  grid-template-columns: minmax(0, auto) minmax(0, 1fr);
   justify-content: space-between;
-  gap: 16px;
+  gap: 4px 16px;
   padding: 10px 0;
   border-top: 1px solid var(--line-soft);
   font-size: 0.8rem;
 }
 .terms__grid dt { color: var(--stone-dim); white-space: nowrap; }
-.terms__grid dd { color: var(--stone); text-align: right; }
+.terms__grid dd { color: var(--stone); text-align: right; min-width: 0; overflow-wrap: anywhere; }
 
 /* ---------- PROCESS ---------- */
 .process { background: var(--ink-2); }
@@ -1406,6 +1473,9 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .contact__form-wrap { position: relative; }
 
 .form { display: flex; flex-direction: column; gap: 30px; }
+/* [hidden] must win over the flex layout: the form is swapped for the summary panel on submit */
+#inquiryForm[hidden],
+#formDone[hidden] { display: none; }
 .form__row { display: grid; gap: 26px; }
 .form__row--two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 
@@ -2042,6 +2112,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
   .manifesto { grid-template-columns: 1fr; gap: 22px; }
 
   .case { grid-template-columns: 1fr; gap: 44px; }
+  .case-card__phone { bottom: -14px; }
   .case__media { padding: 0 0 12% 10%; }
   .case__phone { width: 24%; }
 
