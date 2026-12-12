@@ -340,5 +340,16 @@ window.MOREPICK_DATA = {
       "url": "https://link.coupang.com/a/jpwDiEjBxQ",
       "sourceUrl": "https://www.instagram.com/p/DgcQWy2ToUe/"
     }
+  
+    ,
+    {
+      "id": "039",
+      "name": "홈플래닛 무선 전동 욕실 청소기 (3단계 각도 조절, 충전식, 화이트)",
+      "category": "청소·주방",
+      "description": "손으로 문지르지 않아도 버튼만 누르면 브러시가 회전하는 충전식 전동 청소기입니다. 기름때가 눌어붙은 베이킹 쟁반, 가스레인지 버너·상판 틈새, 싱크대, 세면대의 묵은 물때까지 브러시를 대고 문지르면 때가 풀립니다. 3단계로 각도를 조절할 수 있어 손이 닿기 어려운 구석도 닿고, 브러시 헤드를 바꿔 끼워 쓰는 구성입니다. 충전 시간·사용 시간·방수 등급·부속 구성·배송은 판매처 상세에서 확인해 주세요. 영상 속 제품과 실제 판매 상품은 다를 수 있습니다.",
+      "image": "./img/039.jpg",
+      "url": "https://link.coupang.com/a/jqgJekAUYC",
+      "sourceUrl": "https://www.instagram.com/p/Dg2WElcyWe5/"
+    }
   ]
 };
