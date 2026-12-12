@@ -329,6 +329,16 @@ window.MOREPICK_DATA = {
       "image": "./img/035.jpg",
       "url": "https://link.coupang.com/a/jmMpMLyXcW",
       "sourceUrl": "https://www.instagram.com/p/Dgw7ULrSKml/"
+    },
+    
+    {
+      "id": "038",
+      "name": "가정용 강력 핸디 스팀청소기 고온고압 스팀분사 (화이트, FWKBC-6003)",
+      "category": "청소·주방",
+      "description": "물만 넣고 전원을 켜면 뜨거운 고압 스팀이 나오는 핸디형 스팀청소기입니다. 가스레인지 버너판에 눌어붙은 기름때, 싱크대·수전 물때, 창틀과 타일 틈 먼지, 세탁조 안쪽까지 노즐을 대고 쏘면 때가 불어서 수건으로 닦입니다. 세제를 따로 쓰지 않아도 되고, 노즐·브러시 등 부속을 바꿔 끼워 쓰는 구성입니다. 예열 시간·물탱크 용량·부속 구성·전원 방식·배송은 판매처 상세에서 확인해 주세요. 영상 속 제품과 실제 판매 상품은 다를 수 있습니다.",
+      "image": "./img/038.jpg",
+      "url": "https://link.coupang.com/a/jpwDiEjBxQ",
+      "sourceUrl": "https://www.instagram.com/p/DgcQWy2ToUe/"
     }
   ]
 };
