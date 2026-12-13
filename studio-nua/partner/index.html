@@ -228,6 +228,18 @@ ul, ol { padding: 0; list-style: none; }
 .filmstrip figure { flex: 1 1 0; min-width: 0; }
 .filmstrip img { width: 100%; height: auto; aspect-ratio: 9 / 16; object-fit: cover; border: 1px solid var(--line); }
 .filmstrip figcaption { margin-top: 8px; font-size: 0.62rem; letter-spacing: 0.12em; color: var(--stone-dim); }
+.sample-film { margin: 0; max-width: 320px; }
+.sample-film__video { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; background: #050403; border: 1px solid var(--line); }
+.sample-film figcaption { margin-top: 10px; font-size: 0.64rem; letter-spacing: 0.1em; color: var(--stone-dim); }
+.film-spec { margin-top: 18px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1px; background: var(--line-soft); }
+.film-spec > div { background: var(--ink); padding: 9px 11px; }
+.film-spec dt { font-size: 0.54rem; letter-spacing: 0.18em; color: var(--sand); }
+.film-spec dd { margin: 4px 0 0; font-size: 0.78rem; color: var(--text); }
+.film-block__head em { font-style: normal; color: var(--sand); }
+@media (max-width: 900px) { .sample-film { max-width: 300px; } }
+.sample-block--film30 { grid-template-columns: minmax(0, 320px) minmax(0, 1fr); align-items: start; }
+.sample-block--film30 .film-spec { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+@media (max-width: 900px) { .sample-block--film30 { grid-template-columns: minmax(0, 1fr); } .sample-block--film30 .film-spec { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 
 /* web samples — 썸네일 카드 (2026-12-14) */
 .sample-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(10px, 1.4vw, 16px); margin-top: 20px; }
@@ -579,8 +591,8 @@ ul, ol { padding: 0; list-style: none; }
 
         <div class="sample-block sample-block--film">
           <div class="film-block__head">
-            <h3>영상은 옵션 — AI 브랜드 필름 5편</h3>
-            <p>향수·건강기능식품·스킨케어·카페. 사진 한 장과 AI 컷으로 만든 10~12초 광고입니다. 웹에 얹거나 릴스·플레이스에 그대로 쓰실 수 있습니다.</p>
+            <h3>영상은 옵션 — AI 브랜드 필름 6편</h3>
+            <p>향수·건강기능식품·스킨케어·카페. 사진과 AI 컷으로 만든 10~12초 광고 5편과, 자막·더빙까지 넣은 30초 커머스 1편입니다. 웹에 얹거나 릴스·플레이스에 그대로 쓰실 수 있습니다.</p>
             <div class="sample-links">
               <a href="../#video">영상 5편 재생해서 보기 <i>↗</i></a>
             </div>
@@ -591,6 +603,33 @@ ul, ol { padding: 0; list-style: none; }
             <figure><img src="../assets/video/meditial-poster.jpg" alt="MEDITIAL 포스터" width="720" height="1280" loading="lazy"><figcaption>03 MEDITIAL</figcaption></figure>
             <figure><img src="../assets/video/aurelia-poster.jpg" alt="AURELIA 포스터" width="720" height="1280" loading="lazy"><figcaption>04 AURELIA</figcaption></figure>
             <figure><img src="../assets/video/oat-oak-poster.jpg" alt="OAT & OAK 포스터" width="720" height="1280" loading="lazy"><figcaption>05 OAT &amp; OAK</figcaption></figure>
+            <figure><img src="../assets/video/nua-commerce-30s-poster.jpg" alt="AURELIA 30초 커머스 광고 포스터" width="720" height="1280" loading="lazy"><figcaption>06 AURELIA · 30초</figcaption></figure>
+          </div>
+        </div>
+
+        <div class="sample-block sample-block--film sample-block--film30">
+                    <figure class="sample-film">
+            <video class="sample-film__video" src="../assets/video/nua-commerce-30s.mp4?v=20261214"
+                   poster="../assets/video/nua-commerce-30s-poster.jpg?v=20261214"
+                   width="1080" height="1920" controls playsinline preload="none"
+                   aria-label="AURELIA 리커버리 앰플 30초 커머스 광고 샘플"></video>
+            <figcaption>AURELIA · RECOVERY AMPOULE — 30초 풀편집</figcaption>
+          </figure>
+          <div class="film-block__head">
+            <h3>자막·더빙까지 들어간 <em>30초 커머스</em></h3>
+            <p>
+              같은 AURELIA를 30초 <b>구매전환형</b>으로 다시 만들었습니다. 첫 3초 후킹 → 제품 → 성분 → 사용감 → 사용 후기 → 구매 유도까지 6단 구성에
+              한국어 내레이션, 디자인 자막, 사운드 디자인을 얹었습니다. 릴스·쇼츠·클립에 그대로 올릴 수 있는 1080×1920 마스터로 납품합니다.
+            </p>
+            <div class="sample-links">
+              <a href="../assets/video/nua-commerce-30s.mp4" target="_blank" rel="noopener">30초 원본 MP4 열기 (소리 켜고 보기) <i>↗</i></a>
+            </div>
+            <dl class="film-spec">
+              <div><dt>LENGTH</dt><dd>31초</dd></div>
+              <div><dt>FORMAT</dt><dd>1080×1920 · 30fps</dd></div>
+              <div><dt>MIX</dt><dd>내레이션 · 자막 · SFX</dd></div>
+              <div><dt>PRICE</dt><dd>편당 5만 원</dd></div>
+            </dl>
           </div>
         </div>
       </div>
