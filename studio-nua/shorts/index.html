@@ -54,6 +54,13 @@
   .eyebrow::before{content:"";width:34px;height:1px;background:var(--sand);opacity:.7}
   h1{font-size:clamp(2.1rem,5.4vw,4.1rem);line-height:1.1;letter-spacing:-.035em;font-weight:600;margin:0 0 22px}
   h1 em{font-style:normal;font-weight:500;letter-spacing:-.04em;color:var(--sand)}
+  .hero__in{display:grid;grid-template-columns:minmax(0,1.16fr) minmax(0,.84fr);
+    gap:clamp(26px,3.6vw,60px);align-items:center}
+  .hero__strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;align-self:end}
+  .hero__strip figure{margin:0}
+  .hero__strip img{width:100%;height:auto;aspect-ratio:9/16;object-fit:cover;border:1px solid var(--line);filter:saturate(.96)}
+  .hero__strip figcaption{margin-top:9px;font-size:.56rem;letter-spacing:.2em;color:var(--stone-dim);text-transform:uppercase;text-align:center}
+  @media (max-width:900px){.hero__in{grid-template-columns:minmax(0,1fr)}.hero__strip{max-width:340px}}
   .lede{max-width:44ch;margin:0;color:var(--stone);font-size:clamp(.95rem,1.5vw,1.08rem);line-height:1.8}
   .facts{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;margin:clamp(30px,4vw,46px) 0 0;
     padding:0;background:var(--line-soft);border:1px solid var(--line-soft)}
@@ -173,11 +180,20 @@
 
 <main>
   <section class="hero">
+    <div class="wrap hero__in">
+      <div class="hero__copy">
+        <p class="eyebrow">Shorts · Reels · AI Commerce Edit</p>
+        <h1>3초에 멈추게 하고,<br>30초에 사게 만드는<br><em>숏폼 컷편집</em></h1>
+        <p class="lede">물건 설명이 아니라 <strong>쓰는 상황</strong>으로 시작합니다. 첫 1.5초 후킹, 비트에 붙인 컷 전환,
+          디자인 자막, 효과음과 더빙까지 한 번에 얹어 <strong>1080×1920 세로 마스터</strong>로 24~48시간 안에 납품합니다.</p>
+      </div>
+      <div class="hero__strip">
+        <figure><img src="media/beauty.jpg" alt="AURELIA 뷰티 커머스 28초" width="720" height="1280" fetchpriority="high"><figcaption>01 Beauty</figcaption></figure>
+        <figure><img src="media/living.jpg" alt="HARU 생활용품 26초" width="720" height="1280"><figcaption>02 Living</figcaption></figure>
+        <figure><img src="media/clinic.jpg" alt="LUMIÈRE CLINIC 27초" width="720" height="1280"><figcaption>03 Clinic</figcaption></figure>
+      </div>
+    </div>
     <div class="wrap">
-      <p class="eyebrow">Shorts · Reels · AI Commerce Edit</p>
-      <h1>3초에 멈추게 하고,<br>30초에 사게 만드는<br><em>숏폼 컷편집</em></h1>
-      <p class="lede">물건 설명이 아니라 <strong>쓰는 상황</strong>으로 시작합니다. 첫 1.5초 후킹, 비트에 붙인 컷 전환,
-        디자인 자막, 효과음과 더빙까지 한 번에 얹어 <strong>1080×1920 세로 마스터</strong>로 24~48시간 안에 납품합니다.</p>
       <ul class="facts">
         <li><span>단가</span><b>건당 40,000원</b><small>수정 2회 포함</small></li>
         <li><span>납기</span><b>24~48시간</b><small>1차 시안 기준</small></li>
