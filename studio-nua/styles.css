@@ -3357,3 +3357,159 @@ button, input, select, textarea { font: inherit; color: inherit; }
   color: var(--paper-ink);
   border-bottom: 1px solid rgba(198, 166, 121, 0.85);
 }
+
+/* ==========================================================================
+   HERO — BRAND WEBSITE (2026-12-14 · 홈페이지 제작을 메인으로)
+   ========================================================================== */
+.hero--site {
+  min-height: min(100svh, 900px);
+  background:
+    radial-gradient(56% 62% at 86% 14%, rgba(198, 166, 121, 0.16), transparent 64%),
+    radial-gradient(50% 58% at 2% 96%, rgba(198, 166, 121, 0.07), transparent 70%),
+    var(--ink);
+}
+.hero--site .hero__inner {
+  grid-template-columns: minmax(0, 1.04fr) minmax(0, 0.96fr);
+  gap: clamp(28px, 4.6vw, 76px);
+}
+.hero--site .hero__copy { max-width: 620px; }
+.hero--site .hero__title { font-size: clamp(2.3rem, 4vw, 3.72rem); }
+.hero--site .hero__lead { max-width: 44ch; }
+
+.hero-mock {
+  position: relative;
+  margin: 0;
+  animation: heroFade 1.7s 0.28s var(--ease) both;
+}
+.hero-mock__win {
+  display: block;
+  position: relative;
+  background: #050403;
+  border: 1px solid rgba(243, 238, 229, 0.16);
+  overflow: hidden;
+  box-shadow: 0 60px 120px -52px rgba(0, 0, 0, 0.95), 0 0 90px -46px rgba(198, 166, 121, 0.45);
+  transition: border-color 0.6s var(--ease), box-shadow 0.6s var(--ease);
+}
+.hero-mock__win:hover {
+  border-color: rgba(198, 166, 121, 0.45);
+  box-shadow: 0 66px 130px -52px rgba(0, 0, 0, 0.95), 0 0 110px -40px rgba(198, 166, 121, 0.6);
+}
+.hero-mock__bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 12px;
+  background: #141210;
+  border-bottom: 1px solid var(--line-soft);
+}
+.hero-mock__dots { display: flex; gap: 4px; flex: 0 0 auto; }
+.hero-mock__dots i { width: 5px; height: 5px; border-radius: 50%; background: rgba(243, 238, 229, 0.2); }
+.hero-mock__url {
+  flex: 1 1 auto;
+  min-width: 0;
+  font-size: 0.5rem;
+  letter-spacing: 0.06em;
+  color: var(--stone-dim);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.hero-mock__live {
+  flex: 0 0 auto;
+  padding: 2px 6px;
+  border: 1px solid rgba(198, 166, 121, 0.42);
+  border-radius: 2px;
+  font-size: 0.44rem;
+  letter-spacing: 0.18em;
+  color: var(--sand);
+}
+.hero-mock__win img {
+  display: block;
+  width: 100%;
+  height: auto;
+  transition: transform 1.2s var(--ease);
+}
+.hero-mock__win:hover img { transform: scale(1.018); }
+.hero-mock__phone {
+  position: absolute;
+  right: -16px;
+  bottom: 46px;
+  width: clamp(88px, 11vw, 126px);
+  height: auto;
+  z-index: 2;
+  border: 1px solid rgba(243, 238, 229, 0.22);
+  border-radius: 5px;
+  box-shadow: 0 26px 52px -16px rgba(0, 0, 0, 0.92);
+}
+.hero-mock__cap {
+  margin-top: 12px;
+  max-width: 90%;
+  font-size: 0.58rem;
+  line-height: 1.65;
+  letter-spacing: 0.01em;
+  color: var(--stone-dim);
+}
+.hero-mock__cap a {
+  margin-left: 4px;
+  color: var(--sand);
+  border-bottom: 1px solid rgba(198, 166, 121, 0.4);
+}
+
+/* track emphasis: 홈페이지 메인 / 영상 옵션 */
+.track--main {
+  border-color: rgba(198, 166, 121, 0.34);
+  background: linear-gradient(180deg, rgba(40, 35, 28, 0.82) 0%, rgba(23, 21, 18, 0.55) 100%);
+}
+.track--main:hover { border-color: rgba(198, 166, 121, 0.62); }
+.track--sub { background: rgba(16, 15, 14, 0.6); }
+.track--sub .track__title { color: rgba(244, 240, 232, 0.84); }
+.track--sub .track__price strong { font-size: clamp(1.5rem, 1.9vw, 1.95rem); color: rgba(244, 240, 232, 0.82); }
+.track__tag {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  padding: 4px 8px;
+  border: 1px solid rgba(198, 166, 121, 0.38);
+  border-radius: 2px;
+  font-size: 0.44rem;
+  letter-spacing: 0.22em;
+  color: var(--sand);
+}
+
+/* hero — tablet / mobile: copy first, then the live screen */
+@media (max-width: 980px) {
+  .hero--site {
+    display: block;
+    min-height: 0;
+    padding: clamp(84px, 11vh, 116px) 0 clamp(40px, 6vh, 64px);
+  }
+  .hero--site .hero__inner {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: stretch;
+    min-height: 0;
+    padding: 0;
+    gap: clamp(26px, 4vw, 40px);
+  }
+  .hero--site .hero__copy { max-width: none; padding: 0; }
+  .hero--site .hero__serif,
+  .hero--site .hero__lead { display: block; }
+  .hero--site .hero__facts {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px 0;
+  }
+  .hero--site .hero__facts li:nth-child(odd) { border-left: 0; padding-left: 0; }
+  .hero--site .hero__facts li:nth-child(n + 3) { padding-top: 12px; border-top: 1px solid var(--line-soft); }
+  .hero-mock { width: 100%; max-width: 620px; margin: 0 auto; }
+  .hero-mock__phone { display: none; }
+  .hero-mock__cap { max-width: none; }
+}
+@media (max-width: 640px) {
+  .hero--site .hero__title { font-size: clamp(2.05rem, 9.2vw, 2.85rem); }
+  .hero--site .hero__actions { flex-wrap: wrap; gap: 8px; }
+  .hero--site .hero__actions .btn { flex: 1 1 100%; white-space: normal; padding: 0.92em 1.1em; }
+  .hero-mock__bar { padding: 7px 10px; gap: 8px; }
+  .hero-mock__url { font-size: 0.44rem; }
+}

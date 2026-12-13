@@ -209,7 +209,7 @@ ul, ol { padding: 0; list-style: none; }
 @media (max-width: 620px) { .terms { grid-template-columns: minmax(0, 1fr); } }
 
 /* samples */
-.samples { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: clamp(22px, 3.4vw, 44px); margin-top: clamp(30px, 4vw, 44px); }
+.samples { display: grid; grid-template-columns: minmax(0, 1fr); gap: clamp(16px, 2.2vw, 24px); margin-top: clamp(30px, 4vw, 44px); }
 .sample-block { border: 1px solid var(--line); padding: clamp(20px, 2.6vw, 30px); }
 .sample-block h3 { font-size: 0.95rem; font-weight: 400; letter-spacing: -0.01em; }
 .sample-block p { margin-top: 8px; font-size: 0.8rem; line-height: 1.8; color: var(--stone-dim); }
@@ -222,12 +222,32 @@ ul, ol { padding: 0; list-style: none; }
 .sample-links a:hover { color: var(--text); }
 .sample-links a i { font-style: normal; color: var(--sand); font-size: 0.78rem; }
 .sample-block--film { display: flex; flex-direction: column; }
-.filmstrip { display: flex; gap: 8px; margin-top: 18px; }
+.filmstrip { display: flex; gap: 8px; margin-top: 18px; max-width: 760px; }
 .filmstrip figure { flex: 1 1 0; min-width: 0; }
 .filmstrip img { width: 100%; height: auto; aspect-ratio: 9 / 16; object-fit: cover; border: 1px solid var(--line); }
 .filmstrip figcaption { margin-top: 8px; font-size: 0.62rem; letter-spacing: 0.12em; color: var(--stone-dim); }
+
+/* web samples — 썸네일 카드 (2026-12-14) */
+.sample-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(10px, 1.4vw, 16px); margin-top: 20px; }
+.sample-card {
+  display: flex; flex-direction: column;
+  border: 1px solid var(--line-soft);
+  background: rgba(23, 21, 18, 0.45);
+  transition: border-color 0.45s var(--ease), background-color 0.45s var(--ease), transform 0.45s var(--ease);
+}
+.sample-card:hover { border-color: rgba(198, 166, 121, 0.5); background: rgba(30, 27, 22, 0.66); transform: translateY(-3px); }
+.sample-card__shot { display: block; position: relative; overflow: hidden; border-bottom: 1px solid var(--line-soft); background: #050403; }
+.sample-card__shot img { display: block; width: 100%; height: auto; aspect-ratio: 1720 / 1166; object-fit: cover; object-position: top center; transition: transform 1.1s var(--ease); }
+.sample-card:hover .sample-card__shot img { transform: scale(1.025); }
+.sample-card__body { display: flex; flex-direction: column; gap: 3px; padding: 14px 15px 16px; }
+.sample-card__no { font-size: 0.54rem; letter-spacing: 0.2em; color: var(--sand); }
+.sample-card__name { font-family: var(--serif); font-size: 1.12rem; font-weight: 400; letter-spacing: 0.05em; color: var(--text); }
+.sample-card__meta { font-size: 0.7rem; letter-spacing: 0.02em; color: var(--stone-dim); }
+.sample-card__go { margin-top: 10px; font-size: 0.72rem; color: var(--text); }
+.sample-card__go i { font-style: normal; color: var(--sand); }
+@media (max-width: 900px) { .sample-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px) { .sample-grid { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 860px) {
-  .samples { grid-template-columns: minmax(0, 1fr); }
   .filmstrip figure:nth-child(n+4) { display: none; }
 }
 
@@ -351,6 +371,20 @@ ul, ol { padding: 0; list-style: none; }
       <div class="lineup">
         <article class="lineup__card">
           <p class="lineup__no">01</p>
+          <h3 class="lineup__title">원페이지 · 브랜드 웹<br>— 랜딩</h3>
+          <p class="lineup__meta">원페이지 3영업일 · 반응형 · 검색 세팅</p>
+          <p class="lineup__desc">
+            첫 화면부터 문의 버튼까지 한 페이지에서 끝내는 사이트.
+            기획·문장·디자인·퍼블리싱·배포까지 하고, 필요하면 5페이지 브랜드 사이트로 확장합니다.
+          </p>
+          <ul class="lineup__list">
+            <li>문의 폼 · 전화 · 카카오 · 플레이스 연결</li>
+            <li>PC · 태블릿 · 모바일 반응형</li>
+            <li>제목·설명·OG 등 검색 기본 설정</li>
+          </ul>
+        </article>
+        <article class="lineup__card">
+          <p class="lineup__no">02</p>
           <h3 class="lineup__title">AI 브랜드 영상<br>— 촬영 0%, 12초</h3>
           <p class="lineup__meta">영업일 1~3일 · 9:16 · 1:1 · 16:9</p>
           <p class="lineup__desc">
@@ -365,7 +399,7 @@ ul, ol { padding: 0; list-style: none; }
         </article>
 
         <article class="lineup__card">
-          <p class="lineup__no">02</p>
+          <p class="lineup__no">03</p>
           <h3 class="lineup__title">촬영본 릴스·쇼츠<br>— 컷편집</h3>
           <p class="lineup__meta">영업일 1~2일 · 세로 15초 · 월 다건</p>
           <p class="lineup__desc">
@@ -380,21 +414,8 @@ ul, ol { padding: 0; list-style: none; }
           </ul>
         </article>
 
-        <article class="lineup__card">
-          <p class="lineup__no">03</p>
-          <h3 class="lineup__title">원페이지 · 브랜드 웹<br>— 랜딩</h3>
-          <p class="lineup__meta">원페이지 3영업일 · 반응형 · 검색 세팅</p>
-          <p class="lineup__desc">
-            첫 화면부터 문의 버튼까지 한 페이지에서 끝내는 사이트.
-            기획·문장·디자인·퍼블리싱·배포까지 하고, 필요하면 5페이지 브랜드 사이트로 확장합니다.
-          </p>
-          <ul class="lineup__list">
-            <li>문의 폼 · 전화 · 카카오 · 플레이스 연결</li>
-            <li>PC · 태블릿 · 모바일 반응형</li>
-            <li>제목·설명·OG 등 검색 기본 설정</li>
-          </ul>
-        </article>
       </div>
+
     </div>
   </section>
 
@@ -517,9 +538,46 @@ ul, ol { padding: 0; list-style: none; }
       </div>
 
       <div class="samples">
+        <div class="sample-block sample-block--web">
+          <h3>웹 3종 — 업종별 원페이지</h3>
+          <p>인테리어·카페·필라테스. 모두 실제로 배포된 페이지이고, 카드를 누르면 클라이언트에게 보여주실 화면이 그대로 열립니다.</p>
+          <div class="sample-grid">
+            <a class="sample-card" href="../../atelier-on/" target="_blank" rel="noopener">
+              <span class="sample-card__shot"><img src="../assets/img/mock-atelier-work.webp" alt="ATELIER ON 인테리어 스튜디오 홈페이지 첫 화면" width="1720" height="1166" loading="lazy"></span>
+              <span class="sample-card__body">
+                <span class="sample-card__no">SAMPLE 01 · 인테리어</span>
+                <strong class="sample-card__name">ATELIER ON</strong>
+                <span class="sample-card__meta">원페이지 · 3영업일 · 상담 폼</span>
+                <span class="sample-card__go">라이브 열기 <i>↗</i></span>
+              </span>
+            </a>
+            <a class="sample-card" href="../../cafe-sample/" target="_blank" rel="noopener">
+              <span class="sample-card__shot"><img src="../assets/img/mock-oat-oak-work.webp" alt="OAT &amp; OAK 카페·베이커리 홈페이지 첫 화면" width="1720" height="1166" loading="lazy"></span>
+              <span class="sample-card__body">
+                <span class="sample-card__no">SAMPLE 02 · 카페</span>
+                <strong class="sample-card__name">OAT &amp; OAK</strong>
+                <span class="sample-card__meta">원페이지 · 3영업일 · 예약 연결</span>
+                <span class="sample-card__go">라이브 열기 <i>↗</i></span>
+              </span>
+            </a>
+            <a class="sample-card" href="../../pilates-sample/" target="_blank" rel="noopener">
+              <span class="sample-card__shot"><img src="../assets/img/mock-forma-work.webp" alt="FORMA 필라테스 스튜디오 홈페이지 첫 화면" width="1720" height="1166" loading="lazy"></span>
+              <span class="sample-card__body">
+                <span class="sample-card__no">SAMPLE 03 · 필라테스</span>
+                <strong class="sample-card__name">FORMA</strong>
+                <span class="sample-card__meta">원페이지 · 3영업일 · 체험 신청</span>
+                <span class="sample-card__go">라이브 열기 <i>↗</i></span>
+              </span>
+            </a>
+          </div>
+          <div class="sample-links">
+            <a href="../">스튜디오 누아 홈페이지 <i>↗</i></a>
+          </div>
+        </div>
+
         <div class="sample-block sample-block--film">
-          <h3>영상 5편 — AI 브랜드 필름</h3>
-          <p>향수·건강기능식품·스킨케어·카페. 사진 한 장과 AI 컷으로 만든 10~12초 광고입니다.</p>
+          <h3>영상은 옵션 — AI 브랜드 필름 5편</h3>
+          <p>향수·건강기능식품·스킨케어·카페. 사진 한 장과 AI 컷으로 만든 10~12초 광고입니다. 웹에 얹거나 릴스·플레이스에 그대로 쓰실 수 있습니다.</p>
           <div class="filmstrip">
             <figure><img src="../assets/video/verre-noir-minicar-poster.jpg" alt="VERRE NOIR 미니카 편 포스터" width="720" height="1280" loading="lazy"><figcaption>01 VERRE NOIR</figcaption></figure>
             <figure><img src="../assets/video/verre-noir-poster.jpg" alt="VERRE NOIR 진저쿠키 편 포스터" width="720" height="1280" loading="lazy"><figcaption>02 VERRE NOIR</figcaption></figure>
@@ -529,17 +587,6 @@ ul, ol { padding: 0; list-style: none; }
           </div>
           <div class="sample-links">
             <a href="../#video">영상 5편 재생해서 보기 <i>↗</i></a>
-          </div>
-        </div>
-
-        <div class="sample-block">
-          <h3>웹 3종 — 업종별 원페이지</h3>
-          <p>인테리어·카페·필라테스. 실제로 배포된 페이지이고 지금 열립니다.</p>
-          <div class="sample-links">
-            <a href="../../atelier-on/" target="_blank" rel="noopener">ATELIER ON — 인테리어 스튜디오 <i>↗</i></a>
-            <a href="../../cafe-sample/" target="_blank" rel="noopener">OAT &amp; OAK — 카페·베이커리 <i>↗</i></a>
-            <a href="../../pilates-sample/" target="_blank" rel="noopener">FORMA — 필라테스 스튜디오 <i>↗</i></a>
-            <a href="../">스튜디오 누아 홈페이지 <i>↗</i></a>
           </div>
         </div>
       </div>
