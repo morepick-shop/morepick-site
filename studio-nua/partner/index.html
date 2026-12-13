@@ -238,6 +238,12 @@ ul, ol { padding: 0; list-style: none; }
 .film-block__head em { font-style: normal; color: var(--sand); }
 @media (max-width: 900px) { .sample-film { max-width: 300px; } }
 .sample-block--film30 { grid-template-columns: minmax(0, 320px) minmax(0, 1fr); align-items: start; }
+.sample-block--film30 .sample-film { order: 1; }
+.sample-block--film30 .film-block__head { order: 2; }
+.beatstrip { display: flex; gap: 8px; margin-top: 22px; }
+.beatstrip figure { flex: 1 1 0; min-width: 0; margin: 0; }
+.beatstrip img { width: 100%; height: auto; aspect-ratio: 9 / 16; object-fit: cover; border: 1px solid var(--line-soft); }
+.beatstrip figcaption { margin-top: 7px; font-size: 0.58rem; letter-spacing: 0.14em; color: var(--stone-dim); }
 .sample-block--film30 .film-spec { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 @media (max-width: 900px) { .sample-block--film30 { grid-template-columns: minmax(0, 1fr); } .sample-block--film30 .film-spec { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 
@@ -608,14 +614,7 @@ ul, ol { padding: 0; list-style: none; }
         </div>
 
         <div class="sample-block sample-block--film sample-block--film30">
-                    <figure class="sample-film">
-            <video class="sample-film__video" src="../assets/video/nua-commerce-30s.mp4?v=20261214"
-                   poster="../assets/video/nua-commerce-30s-poster.jpg?v=20261214"
-                   width="1080" height="1920" controls playsinline preload="none"
-                   aria-label="AURELIA 리커버리 앰플 30초 커머스 광고 샘플"></video>
-            <figcaption>AURELIA · RECOVERY AMPOULE — 30초 풀편집</figcaption>
-          </figure>
-          <div class="film-block__head">
+                    <div class="film-block__head">
             <h3>자막·더빙까지 들어간 <em>30초 커머스</em></h3>
             <p>
               같은 AURELIA를 30초 <b>구매전환형</b>으로 다시 만들었습니다. 첫 3초 후킹 → 제품 → 성분 → 사용감 → 사용 후기 → 구매 유도까지 6단 구성에
@@ -630,7 +629,19 @@ ul, ol { padding: 0; list-style: none; }
               <div><dt>MIX</dt><dd>내레이션 · 자막 · SFX</dd></div>
               <div><dt>PRICE</dt><dd>편당 5만 원</dd></div>
             </dl>
+            <div class="beatstrip">
+              <figure><img src="../assets/video/beat-1.9.jpg" alt="AURELIA 30초 광고 후킹 컷 (0:02)" width="360" height="640" loading="lazy"><figcaption>00:02 후킹</figcaption></figure>
+              <figure><img src="../assets/video/beat-10.9.jpg" alt="AURELIA 30초 광고 성분 데이터 컷 (0:11)" width="360" height="640" loading="lazy"><figcaption>00:11 성분</figcaption></figure>
+              <figure><img src="../assets/video/beat-24.0.jpg" alt="AURELIA 30초 광고 구매 유도 컷 (0:24)" width="360" height="640" loading="lazy"><figcaption>00:24 CTA</figcaption></figure>
+            </div>
           </div>
+          <figureclass="sample-film">
+            <video class="sample-film__video" src="../assets/video/nua-commerce-30s.mp4?v=20261214"
+                   poster="../assets/video/nua-commerce-30s-poster.jpg?v=20261214"
+                   width="1080" height="1920" controls playsinline preload="none"
+                   aria-label="AURELIA 리커버리 앰플 30초 커머스 광고 샘플"></video>
+            <figcaption>AURELIA · RECOVERY AMPOULE — 30초 풀편집</figcaption>
+          </figure>
         </div>
       </div>
 
