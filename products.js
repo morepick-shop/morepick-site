@@ -350,6 +350,15 @@ window.MOREPICK_DATA = {
       "image": "./img/039.jpg",
       "url": "https://link.coupang.com/a/jqgJekAUYC",
       "sourceUrl": "https://www.instagram.com/p/Dg2WElcyWe5/"
+    },
+    {
+      "id": "040",
+      "name": "3in1 접이식 마그네틱 무선충전 거치대 (폰·워치·이어폰)",
+      "category": "가전·데스크",
+      "description": "펼치면 거치대, 접으면 손바닥 크기가 되는 접이식 3in1 무선충전기입니다. 폰은 붙이면 바로 충전되면서 거치대 역할을 하고, 워치는 옆 갈고리에, 이어폰은 뒤쪽 패드에 올려두면 됩니다. 충전 속도·호환 기종·어댑터 포함 여부·색상·배송은 판매처 상세에서 확인해 주세요. 영상 속 제품과 실제 판매 상품은 색상·구성이 다를 수 있습니다.",
+      "image": "./img/040.jpg",
+      "url": "https://link.coupang.com/a/jq9pePXE84",
+      "sourceUrl": "https://www.instagram.com/reel/Dg3s_dXyTe8/"
     }
   ]
 };
