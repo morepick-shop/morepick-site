@@ -359,6 +359,15 @@ window.MOREPICK_DATA = {
       "image": "./img/040.jpg",
       "url": "https://link.coupang.com/a/jq9pePXE84",
       "sourceUrl": "https://www.instagram.com/reel/Dg3s_dXyTe8/"
+    },
+    {
+      "id": "041",
+      "name": "PCMOS P70 초강력 무선 터보 제트 에어건 (4단 풍속, 블랙)",
+      "category": "생활·차량",
+      "description": "충전식 무선 송풍기로, 눈이 쌓인 차 유리·보닛부터 세차 뒤 남은 물기, 현관 계단 낙엽, 창틀 먼지까지 바람으로 날려 보내는 제품입니다. 4단계 풍속 조절과 LED 조명·배터리 잔량 표시가 있고, 손에 들고 다니며 쓸 수 있는 휴대용 구성입니다. 최대 회전수·사용 시간·충전 방식·노즐 구성·색상·배송은 판매처 상세에서 확인해 주세요. 영상 속 제품과 실제 판매 상품은 색상·구성이 다를 수 있습니다.",
+      "image": "./img/041.jpg",
+      "url": "https://link.coupang.com/a/jrLzAsg68G",
+      "sourceUrl": "https://www.instagram.com/p/Dg4qnsMSicS/"
     }
   ]
 };
