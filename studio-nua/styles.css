@@ -3505,6 +3505,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
   .hero-mock { width: 100%; max-width: 620px; margin: 0 auto; }
   .hero-mock__phone { display: none; }
   .hero-mock__cap { max-width: none; }
+  .hero--site .hero__sample { font-size: 0.62rem; line-height: 1.7; }
 }
 @media (max-width: 640px) {
   .hero--site .hero__title { font-size: clamp(2.05rem, 9.2vw, 2.85rem); }
