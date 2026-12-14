@@ -369,5 +369,15 @@ window.MOREPICK_DATA = {
       "url": "https://link.coupang.com/a/jrLzAsg68G",
       "sourceUrl": "https://www.instagram.com/p/Dg4qnsMSicS/"
     }
+    ,
+    {
+      "id": "042",
+      "name": "AUZEV 의류 진공 압축팩 + 무선 전동 펌프 세트 (15개입)",
+      "category": "수납·여행",
+      "description": "흰색 무선 흡입기를 압축팩 밸브에 대고 버튼을 누르면 내부 공기가 빠지면서 패딩·니트·이불 같은 부피 큰 옷이 얇게 압축됩니다. 압축한 팩은 캐리어나 옷장 선반에 세워 두거나 쌓아 둘 수 있고, 지퍼를 열면 다시 부풀어 반복 사용할 수 있는 구성입니다. 구성(사이즈·개수)·배터리 사용 시간·충전 방식·배송은 판매처 상세에서 확인해 주세요. 영상 속 제품과 실제 판매 상품은 색상·구성이 다를 수 있습니다.",
+      "image": "./img/042.jpg",
+      "url": "https://link.coupang.com/a/jtqeQGu1PE",
+      "sourceUrl": "https://www.instagram.com/reel/Dgxy8HDzVpO/"
+    }
   ]
 };
