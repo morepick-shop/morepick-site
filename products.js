@@ -379,5 +379,15 @@ window.MOREPICK_DATA = {
       "url": "https://link.coupang.com/a/jtqeQGu1PE",
       "sourceUrl": "https://www.instagram.com/reel/Dgxy8HDzVpO/"
     }
+    ,
+    {
+      "id": "043",
+      "name": "수도꼭지 1440도 각도조절 로봇암 C형 만능 세면대 수전 연장기, 1세트",
+      "category": "욕실·주방",
+      "description": "수도꼭지 끝에 끼우기만 하면 헤드가 팔처럼 꺾여 물줄기 방향을 자유롭게 바꾸는 수전 연장기입니다. 세면대 구석 물때 헹구기, 세수, 설거지 때 물을 원하는 위치로 보내고, 헤드를 돌려 물줄기 방식도 전환할 수 있는 구성입니다. 호환 수전 규격·구성품·색상·배송은 판매처 상세에서 확인해 주세요. 영상 속 제품과 실제 판매 상품은 색상·구성이 다를 수 있습니다.",
+      "image": "./img/043.jpg",
+      "url": "https://link.coupang.com/a/juD9FKt8w1",
+      "sourceUrl": "https://www.instagram.com/reel/DgKDy4RlFRc/"
+    }
   ]
 };
