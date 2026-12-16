@@ -403,6 +403,19 @@ window.MOREPICK_DATA = {
         "https://www.instagram.com/reel/DTpYZHQjX3L/",
         "https://www.instagram.com/reel/Df0LVRrAzWI/"
       ]
+    },
+    {
+      "id": "045",
+      "name": "9홀 접이식 행거 가로세로 멀티 옷걸이, 5개 (색상 선택)",
+      "category": "생활·수납",
+      "description": "행거 봉에 하나를 건 뒤 9개 구멍에 일반 옷걸이를 층층이 걸어 옷장 폭을 덜 차지하게 쓰는 멀티 옷걸이입니다. 가로로 펼치거나 세로로 늘어뜨려 쓸 수 있고, 쓰지 않을 때는 접어 둘 수 있습니다. 옷걸이를 거는 거치대라 거는 옷걸이는 따로 필요하며, 무게가 한쪽으로 쏠리지 않게 가벼운 상의 위주로 거는 편이 안전합니다. 색상·구성·재질·하중 기준·배송은 판매처 상세에서 확인해 주세요. 영상 속 제품과 실제 판매 상품은 색상·구성이 다를 수 있습니다.",
+      "image": "./img/045.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2305322&pageKey=9542128381&itemId=28464183153",
+      "sourceUrls": [
+        "https://www.instagram.com/reel/DfOw1B9h9IT/",
+        "https://www.instagram.com/reel/DdenhXjIXcF/",
+        "https://www.instagram.com/reel/DfoKA37TYAQ/"
+      ]
     }
   ]
 };
