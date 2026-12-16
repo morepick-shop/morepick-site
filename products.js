@@ -388,6 +388,21 @@ window.MOREPICK_DATA = {
       "image": "./img/043.jpg",
       "url": "https://link.coupang.com/a/juD9FKt8w1",
       "sourceUrl": "https://www.instagram.com/reel/DgKDy4RlFRc/"
+    },
+    {
+      "id": "044",
+      "name": "스텔스 와이어 빨랫줄 무타공 건조대, 1개, 블랙",
+      "category": "생활·수납",
+      "description": "벽에 붙이고 다이얼을 돌리면 와이어가 나와 빨래를 걸 수 있는 무타공 빨랫줄입니다. 쓰지 않을 때는 다시 감아 두어 공간을 차지하지 않고, 베란다·욕실·원룸처럼 건조대 놓을 자리가 좁은 곳에 씁니다. 접착 방식과 타공 방식 설치 부속이 함께 오며, 벽 재질·설치 방법·최대 길이·하중·구성은 판매처 상세에서 확인해 주세요. 영상 속 제품과 실제 판매 상품은 색상·구성이 다를 수 있습니다.",
+      "image": "./img/044.jpg",
+      "url": "https://link.coupang.com/a/jv8GfNtMjc",
+      "sourceUrl": "https://www.instagram.com/reel/DbZ2WFQMjNU/",
+      "sourceUrls": [
+        "https://www.instagram.com/reel/DeRcXRkTlfL/",
+        "https://www.instagram.com/reel/DbZ2WFQMjNU/",
+        "https://www.instagram.com/reel/DTpYZHQjX3L/",
+        "https://www.instagram.com/reel/Df0LVRrAzWI/"
+      ]
     }
   ]
 };
