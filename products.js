@@ -416,6 +416,19 @@ window.MOREPICK_DATA = {
         "https://www.instagram.com/reel/DdenhXjIXcF/",
         "https://www.instagram.com/reel/DfoKA37TYAQ/"
       ]
+    },
+    {
+      "id": "046",
+      "name": "슬라이딩 싱크대 하부장 정리대 2단 인출식 바구니 (블랙, 1개)",
+      "category": "생활·수납",
+      "description": "싱크대 하부장에 넣고 바구니를 앞으로 당겨 안쪽 물건까지 꺼내는 2단 슬라이딩 정리대입니다. 세제·청소용품처럼 키 큰 통을 세워 두기 좋고, 바구니를 빼서 닦을 수 있습니다. 조립 방식·사이즈(폭·높이)·재질·하중은 판매처 상세에서 확인해 주세요. 영상 속 제품과 실제 판매 상품은 색상·구성이 다를 수 있습니다.",
+      "image": "./img/046.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2305322&pageKey=9618305814&itemId=28720292000",
+      "sourceUrls": [
+        "https://www.tiktok.com/@_/video/7707819861237353741",
+        "https://www.tiktok.com/@_/video/7644878543549238541",
+        "https://www.tiktok.com/@_/video/7700791484190051597"
+      ]
     }
   ]
 };
