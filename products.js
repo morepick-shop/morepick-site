@@ -429,6 +429,21 @@ window.MOREPICK_DATA = {
         "https://www.tiktok.com/@_/video/7644878543549238541",
         "https://www.tiktok.com/@_/video/7700791484190051597"
       ]
+    },
+    {
+      "id": "047",
+      "name": "코멧 홈 틈새 줄눈 마카펜, 3개",
+      "category": "욕실·주방",
+      "description": "까매지거나 누렇게 변한 타일 줄눈 위에 펜처럼 그어 덮는 줄눈 마카펜입니다. 시공 기사 없이도 벽·바닥·모서리 줄눈 색을 흰색으로 다시 채울 수 있고, 줄눈이 마른 상태에서 먼지를 닦아낸 뒤 그어야 오래갑니다. 마르는 시간·사용 면적·색상·구성·배송은 판매처 상세에서 확인해 주세요. 영상 속 제품과 실제 판매 상품은 색상·구성이 다를 수 있습니다.",
+      "image": "./img/047.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2305322&pageKey=7619157862&itemId=20196331586",
+      "sourceUrls": [
+        "https://www.instagram.com/reel/Dg_F2ExtvKR/",
+        "https://www.instagram.com/reel/Dg8VP1LqPr0/",
+        "https://www.instagram.com/reel/Dg2CiD2h6e7/",
+        "https://www.instagram.com/reel/Dg5JATgxNcW/",
+        "https://www.instagram.com/reel/Dgo78oHEqdK/"
+      ]
     }
   ]
 };
