@@ -444,6 +444,19 @@ window.MOREPICK_DATA = {
         "https://www.instagram.com/reel/Dg5JATgxNcW/",
         "https://www.instagram.com/reel/Dgo78oHEqdK/"
       ]
+    },
+    {
+      "id": "048",
+      "name": "루시아이 올인원 워터 스프레이 유리닦이 3colors, 블루, 1개",
+      "category": "욕실·주방",
+      "description": "손잡이가 물통 겸 스프레이가 되는 3in1 유리 스퀴지입니다. 손잡이를 누르면 물이 나오고, 극세사 패드로 닦은 뒤 스퀴지로 물기를 바로 밀어내 거울·욕실 유리·창문·창틀까지 한 도구로 정리할 수 있습니다. 옐로우·블루·화이트 색상이 있고, 쓰기 전 물통에 물을 채워야 합니다. 물통 용량·패드 분리 세탁·재질·구성·배송은 판매처 상세에서 확인해 주세요. 영상 속 제품과 실제 판매 상품은 색상·구성이 다를 수 있습니다.",
+      "image": "./img/048.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2305322&pageKey=9505871635&itemId=28323672083",
+      "sourceUrls": [
+        "https://www.tiktok.com/@haidingshopth/video/7496768320922766600",
+        "https://www.instagram.com/reel/DhFObpmNWzM/",
+        "https://www.instagram.com/reel/DcUbheFsZXl/"
+      ]
     }
   ]
 };
