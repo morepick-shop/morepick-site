@@ -471,5 +471,19 @@ window.MOREPICK_DATA = {
         "https://www.tiktok.com/@yackville/video/7695864311780101390"
       ]
     }
+,
+    {
+      "id": "050",
+      "name": "코멧 일회용 변기 클리너 대용량 브러쉬 24입 + 핸들 + 전용고리 세트, 레몬향, 1세트",
+      "category": "욕실·주방",
+      "description": "핸들에 일회용 클리너를 끼워 물에 담그면 세정 성분이 풀려 거품이 올라오는 일회용 변기 클리너 세트입니다. 변기 안쪽과 테두리를 닦은 뒤 쓴 클리너는 변기에 넣고 물을 내리거나 쓰레기통에 버리면 되고, 핸들은 전용 고리에 걸어 보관합니다. 리필 24입 + 핸들 + 전용 고리 구성이며, 레몬향·라벤더 등 옵션이 있습니다. 리필이 물에 닿기 전에는 부드러워 힘이 약하다는 후기가 있고, 구성·향·배송은 판매처 상세에서 확인해 주세요. 영상 속 제품과 실제 판매 상품은 색상·구성이 다를 수 있습니다.",
+      "image": "./img/050.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2305322&pageKey=5171872609&itemId=7137136002",
+      "sourceUrls": [
+        "https://www.instagram.com/reel/DctnNJ4M9rq/",
+        "https://www.instagram.com/reel/DdCKGJ8MAad/",
+        "https://www.instagram.com/reel/Dbg5cntNoko/"
+      ]
+    }
   ]
 };
