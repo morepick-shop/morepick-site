@@ -6,6 +6,9 @@
 <meta name="theme-color" content="#ffffff">
 <meta name="description" content="픽템노트 — 센스있는 남자의 생활이 편해지는 꿀템 모음. 영상에 나온 제품을 번호로 찾아보세요.">
 <title>픽템노트 | 생활 꿀템 모음</title>
+<!-- 무료 유입·클릭 측정: XKey(대시보드) + track.js(보조/백업 카운터). /picktem/ 키는 ptn- 으로 분리 -->
+<script src="../track.js?v=20261220"></script>
+<script defer data-site="ilHzPN4E7z" src="https://xkey.co.uk/a.js"></script>
 <style>
 :root{
   --ink:#111214;
@@ -190,6 +193,9 @@ footer b{display:block;font-size:12px;color:var(--ink2);margin-bottom:6px}
     document.getElementById("sName").textContent = p.name;
     document.getElementById("sDesc").textContent = p.description || "";
     document.getElementById("sCta").href = p.url;
+    document.getElementById("sCta").setAttribute("data-xkey-goal", "ptn-" + p.id + " 클릭");
+    document.getElementById("sCta").setAttribute("data-mp", "ptn-" + p.id);
+    if (window.morepickTrack) window.morepickTrack.opened(p.id);
     bd.classList.add("on"); sheet.classList.add("on");
     history.replaceState(null, "", "?p=" + p.id);
   }

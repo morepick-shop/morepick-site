@@ -80,10 +80,13 @@
     for (var i = 0; i < q.length; i++) fireGoal(q[i]);
   });
 
+  /* 픽템노트 전용 모음집(/picktem/)은 키를 ptn- 으로 분리해 본 모음집 수치와 섞이지 않게 한다 */
+  var PFX = /\/picktem(\/|$)/.test(location.pathname) ? "ptn-" : "";
+
   /* ── 페이지뷰 ── */
-  hit("views");
-  hit("views-" + ymd(new Date()));
-  hit("src-" + source());
+  hit(PFX + "views");
+  hit(PFX + "views-" + ymd(new Date()));
+  hit(PFX + "src-" + source());
 
   /* ── 상품 클릭 (카드·모달 구매 버튼: data-mp="022") ── */
   document.addEventListener("click", function (ev) {
@@ -100,10 +103,10 @@
     goal: goal,
     opened: function (id) {
       id = String(id || "");
-      if (!/^[0-9]{3}$/.test(id) || opened[id]) return;
-      opened[id] = 1;
-      hit("open-" + id);
-      goal(id + " 열림");
+      if (!/^[0-9]{3}$/.test(id) || opened[PFX + id]) return;
+      opened[PFX + id] = 1;
+      hit(PFX + "open-" + id);
+      goal(PFX + id + " 열림");
     }
   };
 })();
