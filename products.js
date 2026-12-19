@@ -457,6 +457,19 @@ window.MOREPICK_DATA = {
         "https://www.instagram.com/reel/DhFObpmNWzM/",
         "https://www.instagram.com/reel/DcUbheFsZXl/"
       ]
+    },
+    {
+      "id": "049",
+      "name": "홈플래닛 핸디형 스탠드 스팀다리미, MW-801, 단일 색상",
+      "category": "생활가전·다리미",
+      "description": "버튼만 누르면 스팀이 나오는 핸디형 스팀다리미입니다. 옷걸이에 걸어 둔 셔츠·니트·코트에 대고 밀면 주름이 펴지고, 세워서 보관할 수 있는 스탠드형 겸용입니다. 15초 예열·1500W·280ml 물통·브러시 2종·보관 파우치·물컵 구성이며 물통은 분리형입니다. 색상·구성·배송은 판매처 상세에서 확인해 주세요. 영상 속 제품과 실제 판매 상품은 색상·구성이 다를 수 있습니다.",
+      "image": "./img/049.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2305322&pageKey=310080038&itemId=977484067",
+      "sourceUrls": [
+        "https://www.tiktok.com/@ken.richard95/video/7665164115664571661",
+        "https://www.instagram.com/reel/Dg8TCb1Tsup/",
+        "https://www.tiktok.com/@yackville/video/7695864311780101390"
+      ]
     }
   ]
 };
