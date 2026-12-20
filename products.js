@@ -484,6 +484,20 @@ window.MOREPICK_DATA = {
         "https://www.instagram.com/reel/DdCKGJ8MAad/",
         "https://www.instagram.com/reel/Dbg5cntNoko/"
       ]
+    },
+    {
+      "id": "051",
+      "name": "ahomeone 스테인리스 백조 모양 싱크대 음식물 거름망, 실버, 1개",
+      "category": "욕실·주방",
+      "description": "수도꼭지에 백조 목 모양 고리로 걸어 두는 스테인리스 싱크대 음식물 거름망입니다. 싱크대 배수구를 덮는 바스켓형으로, 설거지하며 나온 음식물과 국물이 쏟아져도 건더기는 바스켓에 걸러지고 물만 아래로 빠집니다. 바스켓만 들어서 쓰레기통에 툭 털면 되고, 평소에는 수세미·행주를 올려 두는 거치대로도 쓸 수 있습니다. 스테인리스 재질이며 크기는 약 22×10×6cm, 실버 색상입니다. 옵션·재고·배송은 판매처 상세에서 확인해 주세요. 영상 속 제품과 실제 판매 상품은 색상·구성이 다를 수 있습니다.",
+      "image": "./img/051.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2305322&pageKey=9581825629",
+      "sourceUrls": [
+        "https://www.instagram.com/reel/Dg7M5L4o-rb/",
+        "https://www.instagram.com/reel/DgpFG6guhKs/",
+        "https://www.instagram.com/reel/Dg4skLaNx-J/",
+        "https://www.instagram.com/reel/DfRjC8pIr8Y/"
+      ]
     }
   ]
 };
