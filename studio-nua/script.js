@@ -622,6 +622,168 @@
     }
   }
 
+  /* ---------- hero showcase: 6 samples switch + swipe ---------- */
+  (function heroShowcase() {
+    var stage = doc.getElementById('heroShowcase');
+    var win = doc.getElementById('heroShowcaseWin');
+    var phone = doc.getElementById('heroShowcasePhone');
+    var deskImg = doc.getElementById('heroShowcaseDesktop');
+    var mobImg = doc.getElementById('heroShowcaseMobile');
+    var glowImg = doc.getElementById('heroShowcaseGlow');
+    var urlEl = doc.getElementById('heroShowcaseUrl');
+    var tabs = doc.querySelectorAll('.hero-tab');
+    if (!stage || !win || !deskImg || !mobImg || !tabs.length) return;
+
+    var SAMPLES = {
+      'atelier': {
+        brand: 'ATELIER ON',
+        label: 'ATELIER ON — 인테리어 스튜디오',
+        desktop: 'assets/img/mock-atelier-work.webp',
+        mobile: 'assets/img/mock-atelier-mobile.webp',
+        deskAlt: 'ATELIER ON 인테리어 스튜디오 홈페이지 첫 화면',
+        mobAlt: 'ATELIER ON 모바일 첫 화면',
+        href: 'https://morepick-shop.github.io/morepick-site/atelier-on/'
+      },
+      'oat-oak': {
+        brand: 'OAT & OAK',
+        label: 'OAT & OAK — 카페 · 베이커리',
+        desktop: 'assets/img/mock-oat-oak-work.webp',
+        mobile: 'assets/img/mock-oat-oak-mobile.webp',
+        deskAlt: 'OAT & OAK 카페·베이커리 홈페이지 첫 화면',
+        mobAlt: 'OAT & OAK 모바일 첫 화면',
+        href: 'https://morepick-shop.github.io/morepick-site/cafe-sample/'
+      },
+      'forma': {
+        brand: 'FORMA',
+        label: 'FORMA — 필라테스 · 자이로토닉',
+        desktop: 'assets/img/mock-forma-work.webp',
+        mobile: 'assets/img/mock-forma-mobile.webp',
+        deskAlt: 'FORMA 필라테스·자이로토닉 홈페이지 첫 화면',
+        mobAlt: 'FORMA 모바일 첫 화면',
+        href: 'https://morepick-shop.github.io/morepick-site/pilates-sample/'
+      },
+      'lumiere': {
+        brand: 'LUMIÈRE CLINIC',
+        label: 'LUMIÈRE CLINIC — 피부과 클리닉',
+        desktop: 'assets/img/mock-lumiere-work.webp',
+        mobile: 'assets/img/mock-lumiere-mobile.webp',
+        deskAlt: 'LUMIÈRE CLINIC 피부과 클리닉 홈페이지 첫 화면',
+        mobAlt: 'LUMIÈRE CLINIC 모바일 첫 화면',
+        href: 'https://morepick-shop.github.io/morepick-site/lumiere-clinic/'
+      },
+      'kinetic': {
+        brand: 'KINETIC LAB',
+        label: 'KINETIC LAB — 퍼스널 트레이닝',
+        desktop: 'assets/img/mock-kinetic-work.webp',
+        mobile: 'assets/img/mock-kinetic-mobile.webp',
+        deskAlt: 'KINETIC LAB 퍼스널 트레이닝 스튜디오 홈페이지 첫 화면',
+        mobAlt: 'KINETIC LAB 모바일 첫 화면',
+        href: 'https://morepick-shop.github.io/morepick-site/kinetic-lab/'
+      },
+      'onul': {
+        brand: 'ONUL',
+        label: 'ONUL — 세무 · 법무 파트너스',
+        desktop: 'assets/img/mock-onul-work.webp',
+        mobile: 'assets/img/mock-onul-mobile.webp',
+        deskAlt: 'ONUL 세무·법무 파트너스 홈페이지 첫 화면',
+        mobAlt: 'ONUL 모바일 첫 화면',
+        href: 'https://morepick-shop.github.io/morepick-site/onul-partners/'
+      }
+    };
+    var keys = Object.keys(SAMPLES);
+    var current = 'atelier';
+    var clearTimer = null;
+
+    function clearLoading() {
+      window.clearTimeout(clearTimer);
+      deskImg.classList.remove('is-loading');
+      mobImg.classList.remove('is-loading');
+      if (glowImg) glowImg.classList.remove('is-loading');
+    }
+    deskImg.addEventListener('load', clearLoading);
+    mobImg.addEventListener('load', clearLoading);
+    deskImg.addEventListener('error', clearLoading);
+    mobImg.addEventListener('error', clearLoading);
+
+    function setSample(key) {
+      var s = SAMPLES[key];
+      if (!s || key === current) return;
+      current = key;
+
+      tabs.forEach(function (btn) {
+        var on = btn.getAttribute('data-sample') === key;
+        btn.classList.toggle('is-active', on);
+        btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+        if (on) {
+          var rail = btn.parentElement;
+          if (rail && rail.scrollWidth > rail.clientWidth + 2) {
+            var left = Math.max(0, btn.offsetLeft - (rail.clientWidth - btn.offsetWidth) / 2);
+            try {
+              rail.scrollTo({ left: left, behavior: reduceMotion ? 'auto' : 'smooth' });
+            } catch (err) {
+              rail.scrollLeft = left;
+            }
+          }
+        }
+      });
+
+      deskImg.classList.add('is-loading');
+      mobImg.classList.add('is-loading');
+      if (glowImg) glowImg.classList.add('is-loading');
+      clearTimer = window.setTimeout(clearLoading, 900);
+
+      deskImg.src = s.desktop;
+      deskImg.alt = s.deskAlt;
+      mobImg.src = s.mobile;
+      mobImg.alt = s.mobAlt;
+      if (glowImg) glowImg.src = s.desktop;
+      if (urlEl) urlEl.textContent = s.label;
+      win.href = s.href;
+      win.setAttribute('aria-label', s.brand + ' 샘플 사이트 열기');
+      if (phone) {
+        phone.href = s.href;
+        phone.setAttribute('aria-label', s.brand + ' 모바일 샘플 사이트 열기');
+      }
+    }
+
+    tabs.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        setSample(btn.getAttribute('data-sample'));
+      });
+    });
+
+    /* preload the other five after the page is idle so switching is instant */
+    window.addEventListener('load', function () {
+      window.setTimeout(function () {
+        keys.forEach(function (k) {
+          if (k === 'atelier') return;
+          var d = new Image(); d.src = SAMPLES[k].desktop;
+          var m = new Image(); m.src = SAMPLES[k].mobile;
+        });
+      }, reduceMotion ? 0 : 700);
+    });
+
+    /* horizontal swipe on the stage (mobile) */
+    var startX = 0, startY = 0, tracking = false;
+    stage.addEventListener('touchstart', function (e) {
+      if (e.touches.length !== 1) return;
+      tracking = true;
+      startX = e.touches[0].clientX;
+      startY = e.touches[0].clientY;
+    }, { passive: true });
+    stage.addEventListener('touchend', function (e) {
+      if (!tracking) return;
+      tracking = false;
+      var t = e.changedTouches[0];
+      var dx = t.clientX - startX;
+      var dy = t.clientY - startY;
+      if (Math.abs(dx) < 42 || Math.abs(dx) < Math.abs(dy) * 1.4) return;
+      var i = keys.indexOf(current);
+      var next = dx < 0 ? (i + 1) % keys.length : (i - 1 + keys.length) % keys.length;
+      setSample(keys[next]);
+    }, { passive: true });
+  })();
+
   /* ---------- year ---------- */
   var year = doc.getElementById('year');
   if (year) year.textContent = String(new Date().getFullYear());

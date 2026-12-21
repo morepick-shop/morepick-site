@@ -27,8 +27,8 @@
 
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="preload" href="assets/fonts/PretendardSubset.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/fonts/fonts.css?v=20261221">
-<link rel="stylesheet" href="styles.css?v=20261214">
+<link rel="stylesheet" href="assets/fonts/fonts.css?v=20261222">
+<link rel="stylesheet" href="styles.css?v=20261222">
 <script>document.documentElement.classList.add('js');</script>
 
 <script type="application/ld+json">
@@ -104,8 +104,11 @@
 
 <main id="main">
 
-  <!-- ① HERO — brand website, 3일 -->
+  <!-- ① HERO — brand website, 3일 · 작업물 쇼케이스 -->
   <section class="hero hero--site" id="top">
+    <div class="hero-showcase__ambient" aria-hidden="true">
+      <img id="heroShowcaseGlow" src="assets/img/mock-atelier-work.webp" alt="" width="1720" height="1166" loading="eager">
+    </div>
     <div class="shell hero__inner">
       <div class="hero__copy">
         <p class="hero__eyebrow"><span class="rule"></span>BRAND WEBSITE &amp; FILM — SEOUL</p>
@@ -115,44 +118,61 @@
           <span class="hero__line"><span>홈페이지, <em>3일</em>.</span></span>
         </h1>
 
-        <p class="hero__serif">A website that brings the inquiry.</p>
+        <p class="hero__sub">첫 화면 한 문장부터 문의 버튼까지, 3일.</p>
 
-        <p class="hero__lead">
+        <div class="hero__actions">
+          <a class="btn btn--light" href="#contact" data-track="web">무료 첫 화면 시안 받아보기 <span aria-hidden="true">→</span></a>
+          <a class="btn btn--ghost hero__actions-more" href="#web">작업 6곳 열어보기</a>
+        </div>
+      </div>
+
+      <div class="hero-showcase" role="group" aria-label="제작한 홈페이지 샘플 6종">
+        <div class="hero-showcase__stage" id="heroShowcase">
+          <a class="hero-showcase__win" id="heroShowcaseWin" href="https://morepick-shop.github.io/morepick-site/atelier-on/" target="_blank" rel="noopener" aria-label="ATELIER ON 샘플 사이트 열기">
+            <span class="hero-showcase__bar" aria-hidden="true">
+              <span class="hero-showcase__dots"><i></i><i></i><i></i></span>
+              <span class="hero-showcase__url" id="heroShowcaseUrl">ATELIER ON — 인테리어 스튜디오</span>
+              <span class="hero-showcase__live">LIVE</span>
+            </span>
+            <span class="hero-showcase__screen">
+              <img class="hero-showcase__desktop" id="heroShowcaseDesktop" src="assets/img/mock-atelier-work.webp" alt="ATELIER ON 인테리어 스튜디오 홈페이지 첫 화면" width="1720" height="1166" fetchpriority="high">
+            </span>
+          </a>
+          <a class="hero-showcase__phone" id="heroShowcasePhone" href="https://morepick-shop.github.io/morepick-site/atelier-on/" target="_blank" rel="noopener" aria-label="ATELIER ON 모바일 샘플 사이트 열기">
+            <img id="heroShowcaseMobile" src="assets/img/mock-atelier-mobile.webp" alt="ATELIER ON 모바일 첫 화면" width="546" height="1035" loading="eager">
+          </a>
+        </div>
+
+        <div class="hero-showcase__tabs" role="group" aria-label="샘플 6종 선택">
+          <button class="hero-tab is-active" type="button" aria-pressed="true" data-sample="atelier"><span>01</span>ATELIER ON</button>
+          <button class="hero-tab" type="button" aria-pressed="false" data-sample="oat-oak"><span>02</span>OAT &amp; OAK</button>
+          <button class="hero-tab" type="button" aria-pressed="false" data-sample="forma"><span>03</span>FORMA</button>
+          <button class="hero-tab" type="button" aria-pressed="false" data-sample="lumiere"><span>04</span>LUMIÈRE</button>
+          <button class="hero-tab" type="button" aria-pressed="false" data-sample="kinetic"><span>05</span>KINETIC LAB</button>
+          <button class="hero-tab" type="button" aria-pressed="false" data-sample="onul"><span>06</span>ONUL</button>
+        </div>
+        <p class="hero-showcase__hint">가상 브랜드로 제작한 실제 배포 샘플 6종 — 이름을 눌러 바꿔 보세요.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- hero brief — 핵심 수치와 상세 설명 (첫 화면 아래로 이동) -->
+  <section class="hero-brief" aria-label="스튜디오 누아 핵심 안내">
+    <div class="shell">
+      <div class="hero-brief__inner">
+        <p class="hero-brief__lead">
           템플릿에 글만 채우지 않습니다. 사장님의 말과 사진으로 <strong>첫 화면 한 문장부터 문의 버튼까지</strong> 한 페이지에 담고,
           PC·모바일·검색 설정과 배포까지 마쳐 <strong>3일</strong> 안에 엽니다.
           영상은 이 홈페이지 첫 화면에 얹는 옵션으로 따로 있습니다.
         </p>
-
-        <div class="hero__actions">
-          <a class="btn btn--light" href="#contact" data-track="web">무료 첫 화면 시안 받아보기 <span aria-hidden="true">→</span></a>
-          <a class="btn btn--ghost" href="#web">작업 6곳 열어보기</a>
-        </div>
-
-        <ul class="hero__facts" aria-label="핵심 조건">
+        <ul class="hero-brief__facts" aria-label="핵심 조건">
           <li><strong>3일</strong><span>상담부터 오픈까지</span></li>
           <li><strong>49만</strong><span>원페이지 · 첫 3곳</span></li>
           <li><strong>5P</strong><span>브랜드 사이트 99만</span></li>
           <li><strong>1개월</strong><span>오픈 후 무상 수정</span></li>
         </ul>
-
-        <p class="hero__sample">아래 화면은 가상 브랜드로 제작해 실제로 배포한 샘플입니다. ATELIER ON · OAT &amp; OAK · FORMA · LUMIÈRE · KINETIC LAB · ONUL 여섯 곳 모두 지금 열립니다.</p>
       </div>
-
-      <figure class="hero-mock">
-        <a class="hero-mock__win" href="https://morepick-shop.github.io/morepick-site/atelier-on/" target="_blank" rel="noopener" aria-label="ATELIER ON 샘플 사이트 열기">
-          <span class="hero-mock__bar" aria-hidden="true">
-            <span class="hero-mock__dots"><i></i><i></i><i></i></span>
-            <span class="hero-mock__url">ATELIER ON — 가상 브랜드 샘플</span>
-            <span class="hero-mock__live">LIVE</span>
-          </span>
-          <img src="assets/img/mock-atelier-work.webp" alt="ATELIER ON 인테리어 스튜디오 홈페이지 첫 화면" width="1720" height="1166" fetchpriority="high">
-        </a>
-        <img class="hero-mock__phone" src="assets/img/mock-atelier-mobile.webp" alt="ATELIER ON 모바일 첫 화면" width="546" height="1035" loading="eager">
-        <figcaption class="hero-mock__cap">
-          ATELIER ON — 인테리어 스튜디오 원페이지. 첫 화면에서 무료 상담까지 한 페이지.
-          <a href="#web">샘플 6종 더 보기</a>
-        </figcaption>
-      </figure>
+      <p class="hero-brief__sample">샘플 6종은 모두 가상 브랜드로 제작해 실제로 배포한 페이지입니다. ATELIER ON · OAT &amp; OAK · FORMA · LUMIÈRE · KINETIC LAB · ONUL 여섯 곳 모두 지금 열립니다.</p>
     </div>
   </section>
 
@@ -1482,6 +1502,6 @@
   </div>
 </footer>
 
-<script src="script.js?v=20261214"></script>
+<script src="script.js?v=20261222"></script>
 </body>
 </html>
