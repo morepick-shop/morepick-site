@@ -226,6 +226,16 @@ window.PICKTEMNOTE_DATA = {
   "image": "./img/024.jpg",
   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2305322&pageKey=9746145339&itemId=29177052089"
 }
+,
+{
+  "id": "025",
+  "name": "제이지 해파리가습기 물멍 도넛 미사일 발사",
+  "category": "신박템",
+  "keywords": "해파리 가습기 물멍 도넛 미사일 무드등 미니가습기 아로마 디퓨저",
+  "description": "물안개가 해파리처럼 떠오르는 무드등 겸 미니 가습기예요. 상단 노즐에서 물안개를 위로 쏘아 올려 해파리·도넛 모양을 만들고, 컬러 LED 조명과 리모컨으로 색과 분무를 바꿀 수 있어요. 물통에 물을 채우고 아로마 오일을 떨어뜨리면 향까지 퍼지고, 물이 떨어지면 자동으로 꺼집니다. 건조한 겨울 책상·침대 머리맡에 두기 좋은 인테리어 소품형 가습기예요. 구성·배송은 쿠팡 상품 상세에서 확인해 주세요.",
+  "image": "./img/025.jpg",
+  "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2305322&pageKey=8472781647"
+}
 
   ]
 };
