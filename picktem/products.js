@@ -234,7 +234,9 @@ window.PICKTEMNOTE_DATA = {
   "keywords": "해파리 가습기 물멍 도넛 미사일 무드등 미니가습기 아로마 디퓨저",
   "description": "물안개가 해파리처럼 떠오르는 무드등 겸 미니 가습기예요. 상단 노즐에서 물안개를 위로 쏘아 올려 해파리·도넛 모양을 만들고, 컬러 LED 조명과 리모컨으로 색과 분무를 바꿀 수 있어요. 물통에 물을 채우고 아로마 오일을 떨어뜨리면 향까지 퍼지고, 물이 떨어지면 자동으로 꺼집니다. 건조한 겨울 책상·침대 머리맡에 두기 좋은 인테리어 소품형 가습기예요. 구성·배송은 쿠팡 상품 상세에서 확인해 주세요.",
   "image": "./img/025.jpg",
-  "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2305322&pageKey=8472781647",
+  "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2305322&pageKey=8472781647"
+}
+,
 {
   "id": "026",
   "name": "BIKASU 스마트 가정용 미니빔 빔프로젝터 휴대용 캠핑용 빔 프로젝터 180도 회전 초점 초고화질, 빔프로젝터+스크린, HY300",
@@ -244,4 +246,15 @@ window.PICKTEMNOTE_DATA = {
   "image": "./img/026.jpg",
   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2305322&pageKey=9212623270&itemId=27215780720"
 }
+,
+{
+  "id": "027",
+  "name": "빈티지 키링 카메라 초경량 레트로 Y2K 디카 128G SD카드 포함, 화이트",
+  "category": "신박템",
+  "keywords": "키링카메라 키링캠 미니디지털카메라 Y2K레트로카메라 초소형카메라",
+  "description": "열쇠고리에 달아 다니다가 화면을 위로 펼치면 그대로 미니 디지털 카메라가 되는 Y2K 감성 키링캠이에요. 1080P HD 촬영과 180도 플립 셀카 화면, 여러 가지 필터, 플래시를 갖췄고 128GB SD카드를 포함해요. 열쇠고리와 목걸이 스트랩으로 가방이나 목에 걸어 다니기 좋은 손바닥만 한 크기예요.",
+  "image": "./img/027.jpg",
+  "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2305322&pageKey=9492618643&itemId=28273166305"
+}
 ]
+};
