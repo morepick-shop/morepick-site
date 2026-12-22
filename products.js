@@ -498,6 +498,19 @@ window.MOREPICK_DATA = {
         "https://www.instagram.com/reel/Dg4skLaNx-J/",
         "https://www.instagram.com/reel/DfRjC8pIr8Y/"
       ]
+    },
+    {
+      "id": "052",
+      "name": "메이썬 기둥식 욕실 코너 수납선반, 4단, 블랙, 1개",
+      "category": "욕실·주방",
+      "description": "벽에 구멍을 뚫지 않고 천장과 바닥 사이에 기둥을 세워 끼우는 4단 욕실 코너 선반입니다. 기둥에 바구니를 원하는 높이로 끼워 샴푸·바디워시처럼 키 큰 용기를 세워 두고, 바구니 옆 고리에 수세미·퍼프를 걸어 둘 수 있습니다. 철망 바구니라 물이 바로 빠지고, 검정 1개 구성입니다. 천장이 평평하고 바닥이 고른 곳에만 설치되며 설치 전 천장 높이를 재야 합니다. 재질·설치 높이 범위·하중·배송은 판매처 상세에서 확인해 주세요. 영상 속 제품과 실제 판매 상품은 색상·구성이 다를 수 있습니다.",
+      "image": "./img/052.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2305322&pageKey=9570697449&itemId=28565310736",
+      "sourceUrls": [
+        "https://www.tiktok.com/@_/video/7697586902316109070",
+        "https://www.tiktok.com/@_/video/7704470441376730399",
+        "https://www.tiktok.com/@_/video/7712327860924550430"
+      ]
     }
   ]
 };
