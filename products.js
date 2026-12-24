@@ -290,8 +290,7 @@ window.MOREPICK_DATA = {
       "image": "./img/033.jpg",
       "url": "https://link.coupang.com/a/jkyldANKpg",
       "sourceUrl": "https://www.instagram.com/p/DguXpYOSvJz/"
-    }
-,
+    },
     {
       "id": "034",
       "name": "초강력 반사 거울 페인트 크롬 (300g, 실버 미러)",
@@ -300,8 +299,7 @@ window.MOREPICK_DATA = {
       "image": "./img/034.jpg",
       "url": "https://link.coupang.com/a/jmbg75d9G0",
       "sourceUrl": "https://www.instagram.com/reel/DgtYxDkElJ4/"
-    }
-,
+    },
     {
       "id": "037",
       "name": "빔프로젝션 무소음 LED 탁상시계 (미러, 날짜·온도 표시)",
@@ -319,8 +317,7 @@ window.MOREPICK_DATA = {
       "image": "./img/036.jpg",
       "url": "https://link.coupang.com/a/jnQwDhdgJ2",
       "sourceUrl": "https://www.instagram.com/reel/DgykQUCSt2y/"
-    }
-,
+    },
     {
       "id": "035",
       "name": "우드노크 원목 USB콘센트 충전형 틈새수납장 (월넛, 2단)",
@@ -330,7 +327,6 @@ window.MOREPICK_DATA = {
       "url": "https://link.coupang.com/a/jmMpMLyXcW",
       "sourceUrl": "https://www.instagram.com/p/Dgw7ULrSKml/"
     },
-    
     {
       "id": "038",
       "name": "가정용 강력 핸디 스팀청소기 고온고압 스팀분사 (화이트, FWKBC-6003)",
@@ -339,9 +335,7 @@ window.MOREPICK_DATA = {
       "image": "./img/038.jpg",
       "url": "https://link.coupang.com/a/jpwDiEjBxQ",
       "sourceUrl": "https://www.instagram.com/p/DgcQWy2ToUe/"
-    }
-  
-    ,
+    },
     {
       "id": "039",
       "name": "홈플래닛 무선 전동 욕실 청소기 (3단계 각도 조절, 충전식, 화이트)",
@@ -368,8 +362,7 @@ window.MOREPICK_DATA = {
       "image": "./img/041.jpg",
       "url": "https://link.coupang.com/a/jrLzAsg68G",
       "sourceUrl": "https://www.instagram.com/p/Dg4qnsMSicS/"
-    }
-    ,
+    },
     {
       "id": "042",
       "name": "AUZEV 의류 진공 압축팩 + 무선 전동 펌프 세트 (15개입)",
@@ -378,8 +371,7 @@ window.MOREPICK_DATA = {
       "image": "./img/042.jpg",
       "url": "https://link.coupang.com/a/jtqeQGu1PE",
       "sourceUrl": "https://www.instagram.com/reel/Dgxy8HDzVpO/"
-    }
-    ,
+    },
     {
       "id": "043",
       "name": "수도꼭지 1440도 각도조절 로봇암 C형 만능 세면대 수전 연장기, 1세트",
@@ -470,8 +462,7 @@ window.MOREPICK_DATA = {
         "https://www.instagram.com/reel/Dg8TCb1Tsup/",
         "https://www.tiktok.com/@yackville/video/7695864311780101390"
       ]
-    }
-,
+    },
     {
       "id": "050",
       "name": "코멧 일회용 변기 클리너 대용량 브러쉬 24입 + 핸들 + 전용고리 세트, 레몬향, 1세트",
@@ -536,6 +527,22 @@ window.MOREPICK_DATA = {
         "https://www.tiktok.com/@_/video/7708204241139059981",
         "https://www.tiktok.com/@_/video/7710433242603719967",
         "https://www.tiktok.com/@_/video/7705285516689771807"
+      ]
+    },
+    {
+      "id": "055",
+      "name": "포유리빙 스틱형 변기 요석제거제, 혼합색상, 12개",
+      "category": "욕실·주방",
+      "description": "물에 적셔 문지르면 변기 도자기에 낀 누런 물때·요석(석회) 자국을 갈아내는 스틱형 퓨미스(경석) 제거제입니다. 회색 돌 스틱에 핑크색 얼굴 모양 손잡이가 달려 있고, 12개 묶음입니다. 손으로 잡고 문지르는 방식이라 힘을 주어야 하고, 거친 재질이라 변기·세면대 같은 단단한 도기 표면에만 쓰는 것이 좋으며, 플라스틱·코팅면(변기 커버 등)이나 타일 줄눈에 쓰면 기스가 나거나 잘 지워지지 않습니다. 사용 전 물에 살짝 적셔 쓰고, 개봉 시 가루가 조금 떨어질 수 있습니다. 색상은 혼합색상으로 섞여 발송될 수 있습니다. 재질·크기·구성·배송은 판매처 상세에서 확인해 주세요. 영상 속 제품과 실제 판매 상품은 색상·구성이 다를 수 있습니다.",
+      "image": "./img/055.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2305322&pageKey=8120257511",
+      "sourceUrls": [
+        "https://www.tiktok.com/@_/video/7668666903342124318",
+        "https://www.tiktok.com/@_/video/7627655852647910687",
+        "https://www.tiktok.com/@_/video/7702304593010527502",
+        "https://www.tiktok.com/@_/video/7704492175471463711",
+        "https://www.tiktok.com/@_/video/7699132804201811213",
+        "https://www.tiktok.com/@_/video/7699136814803733774"
       ]
     }
   ]
