@@ -375,16 +375,18 @@ body.spot-open{overflow:hidden}
   </section>
 </div>
 
-<script src="./products.js?v=20261224-055"></script>
+<script src="./products.js?v=20261226-052"></script>
 <script>
 (function(){
 "use strict";
 
 const data = window.MOREPICK_DATA || {storeUrl:"", products:[]};
-const items = (Array.isArray(data.products) ? data.products : [])
+const allItems = (Array.isArray(data.products) ? data.products : [])
   .filter(p => p && p.name && p.url)
   .slice()
   .sort((a,b) => Number(b.id) - Number(a.id));   // 최신 번호가 위로
+/* hidden:true 인 호(아직 인스타 미업로드)는 메인 목록·검색에서 숨김. ?p=NNN 직행은 allItems 로 계속 열림 */
+const items = allItems.filter(p => !p.hidden);
 
 const search = document.getElementById("search");
 const list = document.getElementById("list");
@@ -599,7 +601,7 @@ function closeSpot(){
 function initDeepLink(){
   const key = readDeepLink();
   if(!key) return;
-  const hit = items.find(p => idKey(p.id) === key);
+  const hit = allItems.find(p => idKey(p.id) === key);
   if(hit){ openSpot(hit); return; }
   try{ history.replaceState(history.state, "", location.pathname); }catch(e){}
   showToast("모음집에 [" + key + "]번 상품이 아직 없어요");
@@ -615,7 +617,7 @@ document.addEventListener("keydown", (e) => {
 /* 주소만 바뀌는 경우(새로고침 없는 해시·뒤로가기)에도 모달 상태를 주소에 맞춘다 */
 function syncFromUrl(){
   const key = readDeepLink();
-  const hit = key ? items.find(p => idKey(p.id) === key) : null;
+  const hit = key ? allItems.find(p => idKey(p.id) === key) : null;
   if(hit){
     if(!spot.hidden && spotProduct && spotProduct.id === hit.id) return;
     openSpot(hit);
