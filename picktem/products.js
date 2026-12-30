@@ -400,5 +400,15 @@ window.PICKTEMNOTE_DATA = {
   "image": "./img/043.jpg",
   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2305322&pageKey=9184068664"
 }
+,
+{
+  "id": "044",
+  "name": "미라클엠 무선 스마트폰 핀마이크, M20RW, 블랙",
+  "category": "신박템",
+  "keywords": "핀마이크 무선마이크 유튜브마이크 브이로그마이크 스마트폰마이크",
+  "description": "충전 케이스 안에 마이크 두 개와 수신기가 쏙 들어 있는 무선 핀마이크예요. 수신기를 폰에 꽂고 마이크를 옷깃에 끼우면 바로 연결돼 목소리가 크고 맑게 담겨요. 노이즈 캔슬링·에코 버튼이 있고, 한 번 충전으로 약 6시간 사용할 수 있어요. 5V 일반 충전기로만 충전해야 하고, 아이폰·PC용 젠더는 케이스에 함께 보관되지 않아요. 구성·배송은 쿠팡 상품 상세에서 확인해 주세요.",
+  "image": "./img/044.jpg",
+  "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2305322&pageKey=7645388263"
+}
 ]
 };
