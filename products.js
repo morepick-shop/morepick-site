@@ -578,6 +578,21 @@ window.MOREPICK_DATA = {
         "https://www.tiktok.com/@_/video/7702877058686356750",
         "https://www.tiktok.com/@_/video/7704841186866973966"
       ]
+    },
+    {
+      "id": "058",
+      "hidden": true,
+      "name": "GUNU 양면 스테인리스 도마, 실버, 40 x 30cm",
+      "category": "주방템",
+      "description": "반복해서 칼질해도 칼자국·냄새·색이 적게 배는 스테인리스 스틸 양면 도마입니다. 물로 헹구면 금방 깨끗해지고, 양면으로 써서 고기용·생선용을 나눠 쓸 수 있습니다. 실버 색상, 가로 40 x 세로 30cm와 가로 50 x 세로 40cm 중 선택할 수 있습니다. 스테인리스라 칼이 닿을 때 소리가 날 수 있고, 젖은 상태에서는 미끄러울 수 있으니 도마 밑에 젖은 행주를 깔아 두면 덜 밀립니다. 옵션·두께·구성·배송은 판매처 상세에서 확인해 주세요. 영상 속 도마는 해외 판매처의 같은 스테인리스 도마로, 모서리에 작은 브랜드 각인이 보일 수 있으나 국내 판매 상품은 각인 없는 실버 스테인리스 도마입니다. 색상·각인·옵션은 달라질 수 있습니다.",
+      "image": "./img/058.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2305322&pageKey=8487391463",
+      "sourceUrls": [
+        "https://www.tiktok.com/@_/video/7714653509005692191",
+        "https://www.tiktok.com/@_/video/7702016659967544590",
+        "https://www.tiktok.com/@_/video/7706712261116595470",
+        "https://www.tiktok.com/@_/video/7712890332110720270"
+      ]
     }
   ]
 };
