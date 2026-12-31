@@ -419,5 +419,14 @@ window.PICKTEMNOTE_DATA = {
   "image": "./img/045.jpg",
   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2305322&pageKey=9009420295"
 }
+{
+  "id": "046",
+  "name": "비타할로 파워클린 휴대용 무선 구강세정기, 화이트, F5030A",
+  "category": "신박템",
+  "keywords": "구강세정기 물치실 무선구강세정기 휴대용구강세정기 치아세정기",
+  "description": "물을 채우고 버튼만 누르면 가는 물줄기로 치아 사이와 잇몸을 씻어주는 휴대용 무선 구강세정기예요. 강력·표준·소프트·펄스 4가지 모드와 일반·플라그·교정·혀클리너 4종 노즐팁이 들어 있고, 300ml 물통은 분리해서 씻을 수 있어요. IPX7 방수라 샤워하면서 써도 되고 USB-C로 충전해요. 처음엔 물이 튀기 쉬우니 입을 살짝 벌리고 천천히 써 보세요. 구성·배송은 쿠팡 상품 상세에서 확인해 주세요.",
+  "image": "./img/046.jpg",
+  "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2305322&pageKey=8415266860"
+}
 ]
 };
