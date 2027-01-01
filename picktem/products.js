@@ -428,5 +428,15 @@ window.PICKTEMNOTE_DATA = {
   "image": "./img/046.jpg",
   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2305322&pageKey=8415266860"
 }
+,
+{
+  "id": "047",
+  "name": "오아 에어리소닉 BLDC 항공모터 고속 초경량 헤어 드라이기 1600W, OHA-032PK, 핑크",
+  "category": "신박템",
+  "keywords": "헤어드라이어 고속헤어드라이어 헤어드라이기 BLDC드라이어 미용가전",
+  "description": "110,000RPM BLDC 항공모터로 센 바람을 내는 고속 헤어드라이기예요. 풍속 2단·풍온 3단에 28~111도까지 온도를 조절할 수 있고, 뒤쪽 원형 LED 표시창으로 온도를 보여줘요. 노즐은 자석식이라 톡 대면 딱 붙고, 냉온풍 자동 순환과 필터 자동 청소 기능도 들어 있어요. 무게는 517g, 코드 길이는 1.2m예요. 구성·배송은 쿠팡 상품 상세에서 확인해 주세요.",
+  "image": "./img/047.jpg",
+  "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2305322&pageKey=8409324207"
+}
 ]
 };
